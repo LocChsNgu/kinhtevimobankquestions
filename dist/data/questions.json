@@ -1,0 +1,5381 @@
+{
+  "metadata": {
+    "title": "Kinh tế Vi mô",
+    "sourceFile": "scanned.pdf",
+    "totalPdfPages": 27,
+    "printedPageRange": "1-30 (thiếu trang 22-24)",
+    "missingPages": [
+      22,
+      23,
+      24
+    ],
+    "missingQuestionNumbers": "203-221 (cùng phần cuối Câu 202 và phần đầu Câu 222)",
+    "totalExtractedEntries": 252,
+    "completeCount": 250,
+    "markedCount": 237,
+    "unmarkedCount": 13,
+    "incompleteCount": 2
+  },
+  "questions": [
+    {
+      "id": 1,
+      "number": 1,
+      "printedPage": 1,
+      "pdfPage": 1,
+      "stem": "Câu nào sau đây đúng",
+      "options": {
+        "A": "Từ kinh tế đến từ từ Hy Lạp là “người suy nghĩa duy lý”",
+        "B": "Nhà kinh tế nghiên cứu sự quản lý các nguồn lực khan hiếm",
+        "C": "Bởi vì nhà kinh tế tin rằng con người theo đuổi những lợi ích tốt nhất của họ, họ không quan tâm tương tác đến người khác.",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 2,
+      "number": 2,
+      "printedPage": 1,
+      "pdfPage": 1,
+      "stem": "Câu nào thuộc về kinh tế vĩ mô:",
+      "options": {
+        "A": "Tỷ lệ thất nghiệp ở nhiều nước rất cao",
+        "B": "Tốc độ găng trưởng GDP bình quân trong giai đoạn 2008-2015 ở Việt Nam khoảng 6%",
+        "C": "Tỷ lệ lạm phát ở Việt Nam khoảng 9% mỗi năm trong giai đoạn 2008-2015",
+        "D": "Cả ba ý trả lời đều đúng"
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 3,
+      "number": 3,
+      "printedPage": 1,
+      "pdfPage": 1,
+      "stem": "Điều nào dưới đây có thể là một quyết định cho việc nghiên cứu của một nhà kinh tế",
+      "options": {
+        "A": "Người ta làm việc thế nào",
+        "B": "Người ta mua gì",
+        "C": "Ai sẽ là người sản xuất ra hàng hóa, dịch vụ",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 4,
+      "number": 4,
+      "printedPage": 1,
+      "pdfPage": 1,
+      "stem": "Hầu hết các nền kinh tế trên thế giới, các nguồn lực được phân bổ bởi",
+      "options": {
+        "A": "Một nhà lập kế hoạch trung tâm duy nhất",
+        "B": "Một số ít các nhà hoạch định trung tâm",
+        "C": "Những doanh nghiệp sử dụng các nguồn lực để cung cấp hàng hóa và dịch vụ",
+        "D": "Hành động kết hợp hợp của hàng triệu hộ gia đình và doanh nghiệp"
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [
+        "C"
+      ],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 5,
+      "number": 5,
+      "printedPage": 1,
+      "pdfPage": 1,
+      "stem": "Khác nhau cơ bản giữa mô hình kinh tế thị trường tự do và nền kinh tế hỗn hợp là",
+      "options": {
+        "A": "Nhà nước quản lý ngân sách",
+        "B": "Nhà nước tham gia quản lý nền kinh tế",
+        "C": "Nhà nước quản lý các quỹ phúc lợi xã hội",
+        "D": "Không câu nào đúng"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 6,
+      "number": 6,
+      "printedPage": 1,
+      "pdfPage": 1,
+      "stem": "Khi cân nhắc làm thế nào để phân bổ những nguồn lực khan hiếm giữa những thành viên khác nhau, hộ gia đình cân nhắc",
+      "options": {
+        "A": "Năng lực mỗi thành viên",
+        "B": "Nỗ lực mỗi thành viên",
+        "C": "Mong muốn mỗi thành viên",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 7,
+      "number": 7,
+      "printedPage": 1,
+      "pdfPage": 1,
+      "stem": "Khi xã hội không thể sản xuất tất cả các hàng hóa và dịch vụ mà mọi người mong muốn có, thì nền kinh tế đang:",
+      "options": {
+        "A": "Khan hiếm",
+        "B": "Dư thừa",
+        "C": "Kém hiệu quả",
+        "D": "Bất bình đẳng"
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 8,
+      "number": 8,
+      "printedPage": 1,
+      "pdfPage": 1,
+      "stem": "Kinh tế học là môn khoa học xã hội nghiên cứu cách thức:",
+      "options": {
+        "A": "Quản lý doanh nghiệp sao cho có lãi",
+        "B": "Lẫn tránh vấn đề khan hiếm cho nhiều khả năng sử dụng khác nhau và cạnh tranh lẫn nhau",
+        "C": "Tạo ra vận may cho cá nhân trên thị trường chứng khoán",
+        "D": "Phân bổ nguồn lực khan hiếm cho nhiều khả năng sử dụng khác nhau"
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 9,
+      "number": 9,
+      "printedPage": 1,
+      "pdfPage": 1,
+      "stem": "Kinh tế học nghiên cứu về cách xã hội quản lý",
+      "options": {
+        "A": "Mong muốn hữu hạn và tài nguyên vô hạn",
+        "B": "Mong muốn vô hạn và tài nguyên hữu hạn",
+        "C": "Mong muốn và tài nguyên hữu hạn",
+        "D": "Mong muốn và tài nguyên vô hạn"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 10,
+      "number": 10,
+      "printedPage": 1,
+      "pdfPage": 1,
+      "stem": "Kinh tế vi mô nghiên cứu:",
+      "options": {
+        "A": "Hành vi của doanh nghiệp, cá nhân và các bên liên quan khi tham gia thị trường trong nền kinh tế",
+        "B": "Tất cả các hoạt động diễn ra trong toàn bộ nền kinh tế ở mọi cấp độ",
+        "C": "Chỉ nghiên cứu ứng xử của người tiêu dùng để tối đa hóa thỏa mãn",
+        "D": "Mức giá chung của một quốc gia"
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [
+        "B"
+      ],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 11,
+      "number": 11,
+      "printedPage": 1,
+      "pdfPage": 1,
+      "stem": "Lý do chính khiến các hộ gia đình và xã hội phải đối mặt với nhiều quyết định là",
+      "options": {
+        "A": "Những nguồn lực khan hiếm",
+        "B": "Hàng hóa và dịch vụ không hiếm",
+        "C": "Thu nhập biến động với chu kỳ kinh doanh",
+        "D": "Con người, về bản chất, có xu hướng bất đồng"
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 12,
+      "number": 12,
+      "printedPage": 2,
+      "pdfPage": 2,
+      "stem": "Nghiên cứu những vấn đề của cả nền kinh tế, đặc biệt là những vấn đề liên quan thất nghiệp, lạm phát gọi là",
+      "options": {
+        "A": "Kinh tế học",
+        "B": "Kinh tế học vi mô",
+        "C": "Kinh tế học thực chứng",
+        "D": "Kinh tế học vĩ mô"
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [
+        "B"
+      ],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 13,
+      "number": 13,
+      "printedPage": 2,
+      "pdfPage": 2,
+      "stem": "Nguồn lực",
+      "options": {
+        "A": "Khan hiếm đối với hộ gia đình nhưng dồi dào cho nền kinh tế",
+        "B": "Dồi dào cho hộ gia đình nhưng khan hiếm đối với nền kinh tế",
+        "C": "Khan hiếm cho cả nền kinh tế và hộ gia đình",
+        "D": "Dồi dào cho hộ gia đình và cho nền kinh tế"
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 14,
+      "number": 14,
+      "printedPage": 2,
+      "pdfPage": 2,
+      "stem": "Thứ nào sau đây không bị khan hiếm",
+      "options": {
+        "A": "Nước",
+        "B": "Thép",
+        "C": "Kim Cương",
+        "D": "Không có câu nào đúng"
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 15,
+      "number": 15,
+      "printedPage": 2,
+      "pdfPage": 2,
+      "stem": "Thuật ngữ nào đề cập đến ý tưởng rằng xã hội có nguồn lực hạn chế và do đó không thể sản xuất tất cả các hàng hóa và dịch vụ mà mọi người muốn có?",
+      "options": {
+        "A": "Phi hiệu quả",
+        "B": "Bất bình đẳng",
+        "C": "Sự khan hiếm",
+        "D": "Thất bại thị trường"
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 16,
+      "number": 16,
+      "printedPage": 2,
+      "pdfPage": 2,
+      "stem": "Từ “economy” đến từ “oikonomo” của Hy Lạp nghĩa là",
+      "options": {
+        "A": "Môi trường",
+        "B": "Sản xuất",
+        "C": "Người quản gia",
+        "D": "Người ra quyết định"
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 17,
+      "number": 17,
+      "printedPage": 2,
+      "pdfPage": 2,
+      "stem": "Từ nào Tiếng Anh dưới đây có nguồn gốc từ Hy Lạp nghĩa là “người quản lý việc nhà”",
+      "options": {
+        "A": "Market",
+        "B": "Consumer",
+        "C": "Producer",
+        "D": "Economy"
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 18,
+      "number": 18,
+      "printedPage": 2,
+      "pdfPage": 2,
+      "stem": "Về cơ bản, kinh tế học giải quyết vấn đề",
+      "options": {
+        "A": "Sự khan hiếm",
+        "B": "Tiền",
+        "C": "Nghèo khó",
+        "D": "Ngân hàng"
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 19,
+      "number": 19,
+      "printedPage": 2,
+      "pdfPage": 2,
+      "stem": "Ví dụ minh họa về “chi phí cơ hội”",
+      "options": {
+        "A": "Chính phủ tăng chi tiêu cho quốc phòng buộc phải giảm chi tiêu các chương trình phúc lợi xã hội",
+        "B": "Chúng ta sẽ đi xem phim hay đi ăn tối?",
+        "C": "nếu tôi dành toàn bộ thời gian để đi học đại học, tôi phải hy sinh số tiền kiếm được do đi làm việc là 60 triệu đồng mỗi năm",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 20,
+      "number": 20,
+      "printedPage": 2,
+      "pdfPage": 2,
+      "stem": "Xã hội phân bổ những nguồn lực khan hiếm cho những mục đích khác nhau. Những nguồn lực khan hiếm này bao gồm",
+      "options": {
+        "A": "Đất",
+        "B": "Con người",
+        "C": "Máy móc",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 21,
+      "number": 21,
+      "printedPage": 2,
+      "pdfPage": 2,
+      "stem": "Các vấn đề cơ bản của hệ thống kinh tế cần giải quyết là",
+      "options": {
+        "A": "Sản xuất sản phẩm gì? Số lượng bao nhiêu?",
+        "B": "Sản xuất bằng phương pháp nào?",
+        "C": "Sản xuất cho ai?",
+        "D": "Cả ba câu trên"
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 22,
+      "number": 22,
+      "printedPage": 2,
+      "pdfPage": 2,
+      "stem": "Câu nào sau đây thuộc kinh tế vi mô:",
+      "options": {
+        "A": "Tỷ lệ thất nghiệp ở Việt Nam hiện nay ở mức cao",
+        "B": "Lợi nhuận kinh tế là động lực thu hút các doanh nghiệp mới gia nhập ngành",
+        "C": "Chính sách tài khóa, chính sách tiền tệ là công cụ điều tiết chính của Chính phủ trong nền kinh tế",
+        "D": "Tỷ lệ lạm phát của Việt Nam năm 2015 là 0,63%"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 23,
+      "number": 23,
+      "printedPage": 2,
+      "pdfPage": 2,
+      "stem": "Chi phí cơ hội là của một quyết định là:",
+      "options": {
+        "A": "Chi phí để ra quyết định đó.",
+        "B": "Chi phí của các cơ hội khác.",
+        "C": "Tổng lợi ích khác bị mất.",
+        "D": "Lợi ích khác lớn nhất bị mất khi ra quyết định."
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 24,
+      "number": 24,
+      "printedPage": 3,
+      "pdfPage": 3,
+      "stem": "Công cụ phân tích nào nêu lên các kết hợp khác nhau giữa hai hàng hóa có thể sản xuất ra khi các nguồn lực được sử dụng có hiệu quả",
+      "options": {
+        "A": "Đường cầu",
+        "B": "Đường đẳng lượng",
+        "C": "Đường giới hạn khả năng sản xuất",
+        "D": "Tổng sản phẩm quốc gia (GNP)"
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 25,
+      "number": 25,
+      "printedPage": 3,
+      "pdfPage": 3,
+      "stem": "Dòng tiền hộ gia đình chi trả trong thị trường hàng hóa, dịch vụ được gọi là",
+      "options": {
+        "A": "Chi tiêu",
+        "B": "Doanh thu",
+        "C": "Tiền lương, tiền công",
+        "D": "Chi phí các yếu tố sản xuất"
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 26,
+      "number": 26,
+      "printedPage": 3,
+      "pdfPage": 3,
+      "stem": "Dòng tiền hộ gia đình nhận được từ hoạt góp vốn đầu tư vào doanh nghiệp được gọi là",
+      "options": {
+        "A": "Lợi nhuận",
+        "B": "Lợi nhuận được chia, lợi tức, cổ tức",
+        "C": "Chi phí đầu tư",
+        "D": "Chi phí các yếu tố sản xuất"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [
+        "A"
+      ],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 27,
+      "number": 27,
+      "printedPage": 3,
+      "pdfPage": 3,
+      "stem": "Dòng tiền hộ gia đình nhận được từ thị trường các yếu tố sản xuất được gọi là",
+      "options": {
+        "A": "Chi tiêu",
+        "B": "Doanh thu",
+        "C": "Tiền lương, tiền công, tiền lãi, lợi nhuận, tiền cho thuê,…",
+        "D": "Chi phí các yếu tố sản xuất"
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 28,
+      "number": 28,
+      "printedPage": 3,
+      "pdfPage": 3,
+      "stem": "Đường giới hạn khả năng sản xuất (đường PPF):",
+      "options": {
+        "A": "Cố định theo thời gian",
+        "B": "Thay đổi theo thời gian, có thể chỉ do công nghệ",
+        "C": "Thay đổi theo thời gian khi và chỉ khi nguồn lực của nền kinh tế thay đổi",
+        "D": "Thay đổi theo thời gian khi mà nguồn lực của nền kinh tế thay đổi hoặc do các yếu tố khác như công nghệ."
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 29,
+      "number": 29,
+      "printedPage": 3,
+      "pdfPage": 3,
+      "stem": "Đường giới hạn khả năng sản xuất (PPF)",
+      "options": {
+        "A": "Những điểm nằm trên đường PPF thể hiện nền kinh tế sản xuất hiệu quả",
+        "B": "Những điểm nằm bên trong đường PPF thể hiện nền kinh tế sản xuất kém hiệu quả",
+        "C": "Những điểm nằm bên ngoài đường PPF thể hiện nền kinh tế không thể đạt được, vì không đủ nguồn lực để sản xuất",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 30,
+      "number": 30,
+      "printedPage": 3,
+      "pdfPage": 3,
+      "stem": "Giá cà phê trên thị trường tăng 10% dẫn đến mức cầu về cà phê trên thị trường giảm 5% với những điều kiện khác không đổi. Vấn đề này thuộc về",
+      "options": {
+        "A": "Kinh tế vi mô, chuẩn tắc",
+        "B": "Kinh tế vĩ mô, chuẩn tắc",
+        "C": "Kinh tế vi mô, thực chứng",
+        "D": "Kinh tế vĩ mô, thực chứng"
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 31,
+      "number": 31,
+      "printedPage": 3,
+      "pdfPage": 3,
+      "stem": "Giả sử A là điểm nằm phía trong đường giới hạn khả năng sản xuất (đường PPF) tương ứng với mức sản xuất 3 sản phẩm X và 5 sản phẩm Y, B là điểm nằm trên đường PPF tương ứng với mức sản xuất 7 sản phẩm X và 9 sản phẩm Y, chi phí cơ hội của từ phương án sản xuất A sang phương án B là",
+      "options": {
+        "A": "4 sản phẩm X và 4 sản phẩm Y",
+        "B": "0",
+        "C": "8 sản phẩm",
+        "D": "4 sản phẩm X"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 32,
+      "number": 32,
+      "printedPage": 3,
+      "pdfPage": 3,
+      "stem": "Khả năng thụ hưởng của các hộ gia đình từ các hàng hóa trong nền kinh tế được quyết định bởi",
+      "options": {
+        "A": "Thị trường hàng hóa",
+        "B": "Thị trường đất đai",
+        "C": "Thị trường các yếu tố sản xuất",
+        "D": "Không câu nào đúng"
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 33,
+      "number": 33,
+      "printedPage": 3,
+      "pdfPage": 3,
+      "stem": "Khái niệm nào sau đây không thể giải thích bằng đường giới hạn khả năng sản xuất",
+      "options": {
+        "A": "Khái niệm chi phí cơ hội",
+        "B": "Khái niệm cung cầu",
+        "C": "Quy luật chi phí cơ hội tăng dần",
+        "D": "Ý tưởng về sự khan hiếm"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 34,
+      "number": 34,
+      "printedPage": 4,
+      "pdfPage": 4,
+      "stem": "Kinh tế học thực chứng nhằm:",
+      "options": {
+        "A": "Mô tả và giải thích các sự kiện, vấn đề kinh tế một cách khách quan có cơ sở khoa học",
+        "B": "Đưa ra những lời chỉ dẫn hoặc những quan điểm chủ quan của các cá nhân",
+        "C": "Giải thích các hành vi ứng xử của các tế bào kinh tế trong các loại thị trường",
+        "D": "Không có câu nào đúng"
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 35,
+      "number": 35,
+      "printedPage": 4,
+      "pdfPage": 4,
+      "stem": "Một lý thuyết hoặc một mô hình kinh tế là",
+      "options": {
+        "A": "Phương trình toán học",
+        "B": "Sự dự đoán về tương lai của nền kinh tế",
+        "C": "Tập hợp các giả định và kết luận rút ra từ các giả định này",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 36,
+      "number": 36,
+      "printedPage": 4,
+      "pdfPage": 4,
+      "stem": "Nền kinh tế nào sau đây có đặc điểm các vấn đề như sản xuất cái gì, như thế nào và cho ai đều được thực hiện theo cơ chế thị trường, thông qua hệ thống giá cả?",
+      "options": {
+        "A": "Kinh tế hỗn hợp",
+        "B": "Kinh tế thị trường thuần túy (kinh tế thị trường tự do)",
+        "C": "Kinh tế kế hoạch tập trung",
+        "D": "Kinh tế truyền thống"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 37,
+      "number": 37,
+      "printedPage": 4,
+      "pdfPage": 4,
+      "stem": "Nền kinh tế nào sau đây có đặc điểm Chính phủ phải giải quyết tất cả các vấn đề sản xuất cái gì, như thế nào và cho ai",
+      "options": {
+        "A": "Kinh tế thị trường thuần túy",
+        "B": "Kinh tế hỗn hợp",
+        "C": "Kinh tế kế hoạch tập trung (kinh tế mệnh lệnh)",
+        "D": "Kinh tế truyền thống"
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 38,
+      "number": 38,
+      "printedPage": 4,
+      "pdfPage": 4,
+      "stem": "Nền kinh tế tổ chức sản xuất có hiệu quả với nguồn tài nguyên khan hiếm khi",
+      "options": {
+        "A": "Gia tăng sản lượng của mặt hàng này buộc phải giảm sản lượng của mặt hàng kia",
+        "B": "Không thể gia tăng sản lượng của mặt hàng này mà không cắt giảm sản lượng của mặt hàng kia",
+        "C": "Nằm trên đường giới hạn khả năng sản xuất",
+        "D": "Cả ba câu trên"
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 39,
+      "number": 39,
+      "printedPage": 4,
+      "pdfPage": 4,
+      "stem": "Nếu bạn mua một lon nước CocaCola",
+      "options": {
+        "A": "Bạn và người bán cùng có lợi",
+        "B": "Bạn sẽ có lợi còn người bán thì không nếu bạn mua vào lúc nửa đêm.",
+        "C": "Người bán có lợi còn bạn sẽ thiệt vì phải trả tiền",
+        "D": "Người bán sẽ có lợi còn bạn chỉ có lợi khi trời nóng"
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 40,
+      "number": 40,
+      "printedPage": 4,
+      "pdfPage": 4,
+      "stem": "Nghiên cứu chi tiết các hãng, hộ gia đình hoặc các cá nhân và thị trường mà ở đó họ giao dịch, tương tác với nhau gọi là",
+      "options": {
+        "A": "Kinh tế học vĩ mô",
+        "B": "Kinh tế học vi mô",
+        "C": "Kinh tế học thực chứng",
+        "D": "Kinh tế học"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 41,
+      "number": 41,
+      "printedPage": 4,
+      "pdfPage": 4,
+      "stem": "Nguồn lực sản xuất là tất cả những vẫn đề bên dưới, trừ:",
+      "options": {
+        "A": "Tiền mà chúng ta giữ để mua hàng hoá",
+        "B": "Đất đai, kỹ năng của lao động và máy móc của doanh nghiệp.",
+        "C": "Đất đai, tinh thần doanh nhân và vốn nhân lực",
+        "D": "Kỹ năng kinh doanh, đất đai và vốn mà doanh nghiệp sở hữu"
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 42,
+      "number": 42,
+      "printedPage": 4,
+      "pdfPage": 4,
+      "stem": "Nhiệm vụ khoa học của kinh tế là",
+      "options": {
+        "A": "Giúp thế giới tránh khỏi sử dụng quá mức nguồn lực khan hiếm",
+        "B": "Giúp chúng ta hiểu về nền kinh tế vận hành như thế nào",
+        "C": "Giúp chúng ta tìm ra cách để làm cho nền kinh tế tốt hơn",
+        "D": "Giúp chúng ta tìm ra cách làm cho xã hội trở nên công bằng hơn"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 43,
+      "number": 43,
+      "printedPage": 4,
+      "pdfPage": 4,
+      "stem": "Những điểm nằm bên trong đường giới hạn khả năng sản xuất",
+      "options": {
+        "A": "Thể hiện nền kinh tế đang phân bổ nguồn lực rất hiệu quả",
+        "B": "Thể hiện nền kinh tế không đủ nguồn lực để sản xuất tổ hợp hai loại hàng hóa",
+        "C": "Thể hiện nền kinh tế đang phân bổ nguồn lực phi hiệu quả",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 44,
+      "number": 44,
+      "printedPage": 5,
+      "pdfPage": 6,
+      "stem": "Những thị trường nào sau đây thuộc về thị trường các yếu tố sản xuất",
+      "options": {
+        "A": "Thị trường đất đai",
+        "B": "Thị trường lao động",
+        "C": "Thị trường vốn",
+        "D": "Cả ba câu trên"
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 45,
+      "number": 45,
+      "printedPage": 5,
+      "pdfPage": 6,
+      "stem": "Phần lớn các vấn đề của nền kinh tế đều được giải quyết bằng cơ chế thị trường, thông qua hệ thống giá cả; Chính phủ sẽ can thiệp vào nền kinh tế chỉ khi có thất bại thị trường và nhằm mục tiêu đảm bảo công bằng xã hội. Đó là đặc điểm của mô hình kinh tế:",
+      "options": {
+        "A": "Kinh tế hỗn hợp",
+        "B": "Kinh tế thị trường thuần túy (kinh tế thị trường tự do)",
+        "C": "Kinh tế kế hoạch tập trung",
+        "D": "Kinh tế truyền thống"
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 46,
+      "number": 46,
+      "printedPage": 5,
+      "pdfPage": 6,
+      "stem": "Phát biểu nào bên dưới xem là thực chứng?",
+      "options": {
+        "A": "Phải chi Việt Nam mở cửa ngoại thương sớm",
+        "B": "Việt Nam nên khuyến khích xuất khẩu.",
+        "C": "Xuất khẩu sẽ làm tăng thặng dư của nhà sản xuất trong nước",
+        "D": "Phá giá trong giai đoạn này không phải là cách làm tốt cho xuất khẩu của Việt Nam"
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [
+        "D"
+      ],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 47,
+      "number": 47,
+      "printedPage": 5,
+      "pdfPage": 6,
+      "stem": "Sự khác biệt giữa hai mục tiêu hiệu quả và công bằng là",
+      "options": {
+        "A": "Hiệu quả đề cập đến độ lớn của “cái bánh kinh tế”, còn công bằng đề cập đến cách phân phối cái bánh kinh tế đó tương đối đồng đều cho các thành viên trong xã hội",
+        "B": "Công bằng đề cập đến độ lớn của “cái bánh kinh tế”, còn hiệu quả đề cập đến cách phân phối cái bánh kinh tế đó tương đối đồng đều cho các thành viên trong xã hội",
+        "C": "Hiệu quả là tối đa hóa của cải làm ra, còn công bằng là tối đa hóa thỏa mãn",
+        "D": "Không câu nào đúng"
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 48,
+      "number": 48,
+      "printedPage": 5,
+      "pdfPage": 6,
+      "stem": "Sự khác nhau giữa thị trường hàng hóa và thị trường các yếu tố sản xuất là trong thị trường hàng hóa:",
+      "options": {
+        "A": "Các Yếu tố sản xuất được bán, còn trong thị trường các yếu tố sản xuất hàng hóa được mua bán",
+        "B": "Người tiêu dùng là người mua, còn trong thị trường các yếu tố sản xuất người sản xuất là người mua",
+        "C": "Người tiêu dùng là người bán, còn trong thị trường các yếu tố sản xuất người sản xuất là người bán",
+        "D": "Không câu nào đúng"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 49,
+      "number": 49,
+      "printedPage": 5,
+      "pdfPage": 6,
+      "stem": "Thuyết “Bàn tay vô hình” của Adam Smith là cách nói khi ông ủng hộ:",
+      "options": {
+        "A": "Nền kinh tế kế hoạch tập tung",
+        "B": "Nền kinh tế hỗn hợp",
+        "C": "Nền kinh tế thị trường",
+        "D": "Nền kinh tế truyền thống"
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [
+        "B"
+      ],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 50,
+      "number": 50,
+      "printedPage": 5,
+      "pdfPage": 6,
+      "stem": "Trong mô hình đường giới hạn khả năng sản xuất (đường PPF), gọi điểm A là điểm mà nền kinh tế đang có phương án phân bổ nguồn lực hiện có để sản xuất 2.200 máy tính và 600 ô tô, điểm B tương ứng với lượng máy tính là 2.000 và 700 ô tô. Di chuyển từ điểm B đến điểm A trên đường PPF:",
+      "options": {
+        "A": "Chi phí cơ hội sản xuất máy tính tăng lên",
+        "B": "Chi phí cơ hội sản xuất ô tô tăng lên",
+        "C": "Chi phí cơ hội sản xuất máy tính và ô tô không thay đổi",
+        "D": "Nền kinh tế sản xuất được nhiều máy tính hơn"
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [
+        "B"
+      ],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 51,
+      "number": 51,
+      "printedPage": 5,
+      "pdfPage": 6,
+      "stem": "Trong mô hình đường giới hạn khả năng sản xuất (đường PPF), gọi điểm A là điểm mà nền kinh tế đang có phương án phân bổ nguồn lực hiện có để sản xuất 2.200 máy tính và 600 ô tô, điểm B tương ứng với lượng máy tính là 2.000 và 700 ô tô. Di chuyển từ điểm A đến điểm B trên đường PPF:",
+      "options": {
+        "A": "Chi phí cơ hội sản xuất máy tính tăng lên",
+        "B": "Chi phí cơ hội sản xuất ô tô tăng lên",
+        "C": "Chi phí cơ hội sản xuất máy tính và ô tô không thay đổi",
+        "D": "Nền kinh tế sản xuất được nhiều máy tính hơn"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 52,
+      "number": 52,
+      "printedPage": 6,
+      "pdfPage": 7,
+      "stem": "Trong mô hình đường giới hạn khả năng sản xuất (đường PPF), khi công nghệ sản xuất của MỘT ngành được cải thiện thì đường PPF dịch chuyển ra bên ngoài. Điều này",
+      "options": {
+        "A": "Minh họa nền kinh tế CHỈ có thể sản xuất nhiều hơn sản phẩm của ngành có công nghệ cải tiến với nguồn lực hiện tại",
+        "B": "Minh họa nền kinh tế CHỈ có thể sản xuất nhiều hơn sản phẩm của ngành không có công nghệ cải tiến với nguồn lực hiện tại",
+        "C": "Minh họa nền kinh tế chỉ có thể sản xuất nhiều hơn sản phẩm của cả hai ngành với nguồn lực hiện tại",
+        "D": "Không có gì thay đổi"
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 53,
+      "number": 53,
+      "printedPage": 6,
+      "pdfPage": 7,
+      "stem": "Trong mô hình đường giới hạn khả năng sản xuất (đường PPF), khi công nghệ sản xuất của MỘT ngành được cải thiện thì đường PPF dịch chuyển ra bên ngoài. Điều này",
+      "options": {
+        "A": "Minh họa cho nền kinh tế có sự tăng trưởng",
+        "B": "Minh họa cho nền kinh tế có sự suy thoái",
+        "C": "Nền kinh tế không có thay đổi gì",
+        "D": "Không thể xác định được nền kinh tế đang thay đổi tích cực hay không"
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 54,
+      "number": 54,
+      "printedPage": 6,
+      "pdfPage": 7,
+      "stem": "Trong mô hình đường giới hạn khả năng sản xuất (đường PPF), khi công nghệ sản xuất của một ngành được cải thiện thì",
+      "options": {
+        "A": "Đường PPF dịch chuyển song song ra bên ngoài",
+        "B": "Đường PPF dịch chuyển bên ngoài, trong đó mở rộng sản lượng về phía ngành có công nghệ cải tiến hơn",
+        "C": "Đường PPF dịch chuyển bên ngoài, trong đó mở rộng sản lượng về phía ngành không có công nghệ cải tiến hơn",
+        "D": "Đường PPF dịch chuyển song song ra vào bên trong"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 55,
+      "number": 55,
+      "printedPage": 6,
+      "pdfPage": 7,
+      "stem": "Trong mô hình đường giới hạn khả năng sản xuất, khi nguồn lực được chuyển từ ngành này sang ngành khác thì điều này minh họa",
+      "options": {
+        "A": "Sự dịch chuyển dọc theo đường giới hạn khả năng sản xuất",
+        "B": "Sự dịch chuyển đường giới hạn khả năng sản xuất ra bên ngoài",
+        "C": "Sự dịch chuyển đường giới hạn khả năng sản xuất vào bên trong",
+        "D": "Đường giới hạn khả năng sản xuất không thay đổi"
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 56,
+      "number": 56,
+      "printedPage": 6,
+      "pdfPage": 7,
+      "stem": "Trong mô hình nền kinh tế kế hoạch tập trung thì:",
+      "options": {
+        "A": "Thị trường giữ vai trò chủ đạo qua “bàn tay vô hình của thị trường”",
+        "B": "Chính phủ giữ vai trò chủ đạo, chỉ đạo mọi quyết định sản xuất cái gì, như thế nào và cho ai qua “bàn tay hữu hình của nhà nước”",
+        "C": "Cả thị trường và nhà nước giữ vai trò chủ đạo",
+        "D": "Cả thị trường và nhà nước không giữ vai trò nào"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 57,
+      "number": 57,
+      "printedPage": 6,
+      "pdfPage": 7,
+      "stem": "Trong mô hình nền kinh tế thị trường tự do, các vấn đề cơ bản của hệ thống kinh tế được giải quyết:",
+      "options": {
+        "A": "Thông qua kế hoạch của Chính phủ",
+        "B": "Thông qua thị trường",
+        "C": "Thông qua thị trường và kế hoạch của Chính phủ",
+        "D": "Cả ba câu trên"
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 58,
+      "number": 58,
+      "printedPage": 6,
+      "pdfPage": 7,
+      "stem": "Trong những vấn đề sau đây, vấn đề nào thuộc kinh tế học chuẩn tắc",
+      "options": {
+        "A": "Tại sao nền kinh tế Việt Nam bị lạm phát cao vào 2 năm 1987-1988",
+        "B": "Tác hại của việc sản xuất, vận chuyển và sử dụng ma túy",
+        "C": "Chính phủ nên can thiệp vào nền kinh tế thị trường tới mức độ nào?",
+        "D": "Không câu nào đúng"
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 59,
+      "number": 59,
+      "printedPage": 6,
+      "pdfPage": 7,
+      "stem": "Vai trò của một nhà kinh tế",
+      "options": {
+        "A": "Với nhà kinh tế, tốt nhất nên xem họ là cố vấn chính sách",
+        "B": "Với nhà kinh tế, tốt nhất nên xem họ là nhà khoa học",
+        "C": "Khi cố gắng giải thích thế giới, nhà kinh tế là nhà tư vấn chính sách; còn khi nỗ lực cải thiện thế giới, họ là nhà khoa học",
+        "D": "Khi cố gắng giải thích thế giới, nhà kinh tế là nhà khoa học; còn khi nỗ lực cải thiện thế giới, họ là nhà tư vấn chính sách"
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 60,
+      "number": 60,
+      "printedPage": 7,
+      "pdfPage": 8,
+      "stem": "Vấn đề nào sau đây thuộc kinh tế học chuẩn tắc:",
+      "options": {
+        "A": "Mức tăng trưởng GDP ở Việt Nam năm 2015 là 6,68%",
+        "B": "Tỷ lệ lạm phát ở Việt Nam năm 2008 là 22%",
+        "C": "Giá dầu thế giới đạt kỷ lục vào ngày 11/07/2008 là 147 USD/ thùng, nhưng đến ngày 10/08/2016 chỉ còn 45,72 USD/ thùng",
+        "D": "Phải có hiệu thuốc miễn phí phục vụ người già và trẻ em"
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 61,
+      "number": 61,
+      "printedPage": 7,
+      "pdfPage": 8,
+      "stem": "Biểu cầu cho thấy",
+      "options": {
+        "A": "Lượng cầu về một loại hàng hóa cụ thể tại các mức giá khác nhau",
+        "B": "Lượng cầu về một loại hàng hóa cụ thể sẽ thay đổi khi thu nhập thay đổi",
+        "C": "Lượng cầu cụ thể sẽ được cung ứng cho thị trường tại các mức giá khác nhau",
+        "D": "Lượng cầu của một hàng hóa cụ thể sẽ thay đổi khi giá các hàng hóa liên quan thay đổi"
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 62,
+      "number": 62,
+      "printedPage": 7,
+      "pdfPage": 8,
+      "stem": "Chọn câu đúng trong những câu sau",
+      "options": {
+        "A": "Thu nhập người tiêu dùng tăng sẽ làm đường cung dịch sang phải",
+        "B": "Giá các yếu tố đầu vào tăng sẽ làm đường cung dịch phải",
+        "C": "Hệ số co giãn của cung luôn nhỏ hơn 0",
+        "D": "Phản ứng của người tiêu dùng dễ dàng và nhanh chóng hơn nhà sản xuất"
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [
+        "C"
+      ],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 63,
+      "number": 63,
+      "printedPage": 7,
+      "pdfPage": 8,
+      "stem": "Đối với một đường cầu tuyến tính",
+      "options": {
+        "A": "Độ co giãn của cầu theo giá thay đổi, nhưng độ dốc của đường cầu không thay đổi",
+        "B": "Độ co giãn của cầu thay đổi theo giá và độ dốc của đường cầu đều không thay đổi",
+        "C": "Độ dốc của đường cầu thay đổi, nhưng độ co giãn của cầu theo giá không thay đổi",
+        "D": "Độ co giãn của cầu theo giá và độ dốc của đường cầu đều thay đổi"
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 64,
+      "number": 64,
+      "printedPage": 7,
+      "pdfPage": 8,
+      "stem": "Đường cầu của bột giặt OMO dịch chuyển sang phải là do",
+      "options": {
+        "A": "Giá bột giặt OMO giảm",
+        "B": "Giá hóa chất nguyên liệu giảm",
+        "C": "Giá các loại bột giặt khác giảm",
+        "D": "Giá các loại bột giặt khác tăng"
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [
+        "C"
+      ],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 65,
+      "number": 65,
+      "printedPage": 7,
+      "pdfPage": 8,
+      "stem": "Đường cầu sản phẩm X dịch chuyển khi",
+      "options": {
+        "A": "Giá sản phẩm X thay đổi",
+        "B": "Chi phí sản xuất sản phẩm X thay đổi",
+        "C": "Thu nhập của người tiêu thụ thay đổi",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 66,
+      "number": 66,
+      "printedPage": 7,
+      "pdfPage": 8,
+      "stem": "Đường cầu về điện thoại dịch chuyển sang phải là do",
+      "options": {
+        "A": "Chi phí lắp đặt giảm",
+        "B": "Thu nhập dân chúng tăng",
+        "C": "Do đầu tư của các công ty đầu tư viễn thông nước ngoài",
+        "D": "Giá lắp đặt điện thoại giảm"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 67,
+      "number": 67,
+      "printedPage": 7,
+      "pdfPage": 8,
+      "stem": "Đường cung của sản phẩm X dịch chuyển do",
+      "options": {
+        "A": "Giá sản phẩm X thay đổi",
+        "B": "Thu nhập của người tiêu dùng thay đổi",
+        "C": "Thuế thay đổi",
+        "D": "Giá sản phẩm thay thế giảm"
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 68,
+      "number": 68,
+      "printedPage": 7,
+      "pdfPage": 8,
+      "stem": "Đường cung phản ánh",
+      "options": {
+        "A": "Sự chênh lệch giữa số cầu hàng hóa và số cung hàng hóa ở mỗi mức giá",
+        "B": "Số lượng hàng hóa mà nhà sản xuất sẽ bán ra ứng với mỗi mức giá trên thị trường",
+        "C": "Số lượng hàng hóa tối đa mà ngành có thể sản xuất, không kể đến giá cả",
+        "D": "Mức giá cao nhất mà nhà sản xuất chấp nhận ứng với mỗi mức sản lượng"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 69,
+      "number": 69,
+      "printedPage": 7,
+      "pdfPage": 8,
+      "stem": "Giá của hàng hóa A tăng, làm đường cầu của hàng hóa B dời sang trái",
+      "options": {
+        "A": "B là hàng thứ cấp",
+        "B": "A là hàng thông thường",
+        "C": "A và B là hàng hóa bổ sung nhau",
+        "D": "A và B là hàng hóa thay thế nhau"
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 70,
+      "number": 70,
+      "printedPage": 8,
+      "pdfPage": 5,
+      "stem": "Hàm cung và cầu của sản phẩm X có dạng: P = Qs+5 và P=-1/2Qd+20. Giá và lượng cân bằng là",
+      "options": {
+        "A": "Q=5 và P= 10",
+        "B": "Q=10 và P= 15",
+        "C": "Q=8 và P= 16",
+        "D": "Q=20 và P= 10"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 71,
+      "number": 71,
+      "printedPage": 8,
+      "pdfPage": 5,
+      "stem": "Hàm cung và cầu của sản phẩm X có dạng: P = Qs+5 và P=-1/2Qd+20. Muốn giá cân bằng P=18 thì hàm cung mới có dạng",
+      "options": {
+        "A": "P= Qs+14",
+        "B": "P= Qs-14",
+        "C": "P= Qs+13",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 72,
+      "number": 72,
+      "printedPage": 8,
+      "pdfPage": 5,
+      "stem": "Hàm cung và cầu của sản phẩm X có dạng: P = Qs+5 và P=-1/2Qd+20. Nếu Chính phủ ấn định mức giá P=18 và mua hết sản phẩm thừ thì Chính phủ phải chi ra bao nhiêu tiền",
+      "options": {
+        "A": "108",
+        "B": "162",
+        "C": "180",
+        "D": "tất cả đều sai"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 73,
+      "number": 73,
+      "printedPage": 8,
+      "pdfPage": 5,
+      "stem": "Hàm số cầu của một hàng hóa là tương quan giữa",
+      "options": {
+        "A": "Lượng cầu hàng hóa đó với giá cả của nó",
+        "B": "Lượng cầu hàng hóa đó với tổng hữu dụng",
+        "C": "Lượng cầu hàng hóa đó với tổng chi tiêu của người bán",
+        "D": "Lượng cầu hàng hóa đó với tổng doanh thu của người bán"
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 74,
+      "number": 74,
+      "printedPage": 8,
+      "pdfPage": 5,
+      "stem": "Hàng hóa A là hàng hóa thứ cấp. Nếu giá của A giảm đột ngột còn một nửa thì sẽ làm lượng cầu của hàng A",
+      "options": {
+        "A": "Tăng lên",
+        "B": "Không thay đổi",
+        "C": "Giảm xuống",
+        "D": "Các câu trên đều sai"
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 75,
+      "number": 75,
+      "printedPage": 8,
+      "pdfPage": 5,
+      "stem": "Khi thu nhập giảm, các yếu tố khác không đổi, giá cả và lượng cân bằng mới của hàng hóa thông thường sẽ",
+      "options": {
+        "A": "Giá thấp hơn và lượng cân bằng lớn hơn",
+        "B": "Giá cao hơn và lượng cân bằng nhỏ hơn",
+        "C": "Giá thấp hơn và lượng cân bằng nhỏ hơn",
+        "D": "Không thay đổi"
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 76,
+      "number": 76,
+      "printedPage": 8,
+      "pdfPage": 5,
+      "stem": "Giả sử hàm cầu thị trường một loại nông sản là P=-0,5Q+40. Lượng cung trên thị trường đang là 40. Vậy mức giá cân bằng trên thị trường là",
+      "options": {
+        "A": "P=10",
+        "B": "P=20",
+        "C": "P=40",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 77,
+      "number": 77,
+      "printedPage": 8,
+      "pdfPage": 5,
+      "stem": "Nếu giá sản phẩm X tăng lên, trong điều kiện các yếu tố khác không đổi",
+      "options": {
+        "A": "Cầu sản phẩm X tăng lên",
+        "B": "Khối lượng tiêu thụ sản phẩm X tăng lên",
+        "C": "Khối lượng tiêu thụ sản phẩm X giảm xuống",
+        "D": "Phần chi tiêu sản phẩm X tăng lên"
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 78,
+      "number": 78,
+      "printedPage": 8,
+      "pdfPage": 5,
+      "stem": "Nếu mục tiêu của công ty là tối đa hóa doanh thu và cầu về sản phẩm của công ty tại mức giá hiện tại là co giãn nhiều thì công ty nên",
+      "options": {
+        "A": "Tăng giá",
+        "B": "Giảm giá",
+        "C": "Tăng lượng bán",
+        "D": "Giữ nguyên giá"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 79,
+      "number": 79,
+      "printedPage": 8,
+      "pdfPage": 5,
+      "stem": "Py=4 thì lượng cầu Qx=10 và khi Py=6 thì lượng cầu Qx=12. Trong điều kiện các yếu tố khác không thay đổi, có thể kết luận X và Y là hai sản phẩm",
+      "options": {
+        "A": "Bổ sung nhau",
+        "B": "Thay thế nhau",
+        "C": "Vừa thay thế, vừa bổ sung nhau",
+        "D": "Không liên quan"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 80,
+      "number": 80,
+      "printedPage": 8,
+      "pdfPage": 5,
+      "stem": "Quy luật cầu chỉ ra rằng",
+      "options": {
+        "A": "Giữa lượng cầu hàng hóa này và giá của hàng hóa thay thế có mối liên hệ với nhau",
+        "B": "Giữa lượng cầu và thu nhập có mối quan hệ đồng biến",
+        "C": "Giữa lượng cầu hàng hóa và sở thích có mối quan hệ đồng biến",
+        "D": "Giữa lượng cầu hàng hóa và giá của nó có mối quan hệ nghịch biến"
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 81,
+      "number": 81,
+      "printedPage": 9,
+      "pdfPage": 9,
+      "stem": "Quy luật cung chỉ ra rằng",
+      "options": {
+        "A": "Sự gia tăng cầu trực tiếp dẫn đến sự gia tăng cung",
+        "B": "Nhà sản xuất sẵn sàng cung ứng ít hơn với mức giá cao hơn",
+        "C": "Có mối quan hệ nghịch biến giữa cung và giá cả",
+        "D": "Nhà sản xuất sẵn sàng cung ứng nhiều hơn với mức giá cao hơn"
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 82,
+      "number": 82,
+      "printedPage": 9,
+      "pdfPage": 9,
+      "stem": "Sự di chuyển dọc đường cung cho thấy khi giá hàng hóa giảm",
+      "options": {
+        "A": "Lượng cung giảm",
+        "B": "Đường cung dịch chuyển sang phải",
+        "C": "Lượng cung tăng",
+        "D": "Đường cung dịch chuyển sang trái"
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 83,
+      "number": 83,
+      "printedPage": 9,
+      "pdfPage": 9,
+      "stem": "Tìm câu sai",
+      "options": {
+        "A": "Thu nhập giảm sẽ làm cho hầu hết các đường cầu hàng hóa dịch chuyển sang trái",
+        "B": "Những hàng hóa thiết yếu có độ co giãn của cầu theo giá nhỏ",
+        "C": "Đường cầu biểu hiện mối quan hệ giữa giá và lượng cầu",
+        "D": "Giá thuốc lá tăng mạnh làm đường cầu thuốc lá dịch chuyển sang trái"
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 84,
+      "number": 84,
+      "printedPage": 9,
+      "pdfPage": 9,
+      "stem": "Trong trường hợp nào đường cung của xăng sẽ dời sang trái",
+      "options": {
+        "A": "Giá xăng giảm",
+        "B": "Mức lương của công nhân lọc dầu tăng lên",
+        "C": "có sự cải tiến trong lọc dầu",
+        "D": "Tất cả các trường hợp này"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [
+        "C"
+      ],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 85,
+      "number": 85,
+      "printedPage": 9,
+      "pdfPage": 9,
+      "stem": "Trong trường hợp nào đường cung Pepsi dời sang phải",
+      "options": {
+        "A": "Thu nhập người tiêu dùng giảm",
+        "B": "Giá nguyên liệu tăng",
+        "C": "Giá của Coca tăng",
+        "D": "Không có trường hợp nào đúng"
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [
+        "C"
+      ],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 86,
+      "number": 86,
+      "printedPage": 9,
+      "pdfPage": 9,
+      "stem": "Trong trường hợp nào giá bia sẽ tăng",
+      "options": {
+        "A": "Đường cầu của bia dịch chuyển sang phải",
+        "B": "Đường cung của bia dịch chuyển sang trái",
+        "C": "Không trường hợp nào",
+        "D": "Cả hai trường hợp đường cầu dịch chuyển sang phải và đường cung dịch chuyển sang trái"
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 87,
+      "number": 87,
+      "printedPage": 9,
+      "pdfPage": 9,
+      "stem": "Trong trường hợp nào sau đây làm dịch chuyển đường cầu TV Sony về bên phải: (1) Thu nhập dân chúng tăng; (2) Giá TV Panasonic tăng; (3) giá TV Sony giảm",
+      "options": {
+        "A": "Trường hợp (1) và (3)",
+        "B": "Trường hợp (1) và (2)",
+        "C": "Trường hợp (2) và (3)",
+        "D": "Cả ba trường hợp"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 88,
+      "number": 88,
+      "printedPage": 9,
+      "pdfPage": 9,
+      "stem": "Ý nghĩa kinh tế của đường cung thẳng đứng là",
+      "options": {
+        "A": "Nhà sản xuất sẵn sàng cung ứng nhiều hơn tại mức giá thấp hơn",
+        "B": "Dù mức giá cả là bao nhiêu thì nhà sản xuất cũng chỉ cung ứng một lượng nhất định cho thị trường",
+        "C": "Nhà cung ứng sẵn sàng cung ứng nhiều hơn khi giá cả cao hơn",
+        "D": "Chỉ có một mức giá làm cho nhà sản xuất cung ứng hàng hóa cho thị trường"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 89,
+      "number": 89,
+      "printedPage": 9,
+      "pdfPage": 9,
+      "stem": "Yếu tố nào không phải là yếu tố quyết định đường cung",
+      "options": {
+        "A": "Những thay đổi về công nghệ",
+        "B": "Mức thu nhập",
+        "C": "Thuế và trợ cấp",
+        "D": "Chi phí nguồn lực để sản xuất hàng hóa"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 90,
+      "number": 90,
+      "printedPage": 9,
+      "pdfPage": 9,
+      "stem": "Yếu tố nào sau đây không được coi là yếu tố quyết định cầu hàng hóa",
+      "options": {
+        "A": "Giá hàng hóa liên quan",
+        "B": "Thị hiếu, sở thích",
+        "C": "Giá các yếu tố đầu vào để sản xuất hàng hóa",
+        "D": "Thu nhập người tiêu dùng"
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 91,
+      "number": 91,
+      "printedPage": 9,
+      "pdfPage": 9,
+      "stem": "Đặc điểm nào sau đây không phải là đặc điểm của một thị trường cạnh tranh hoàn hảo?",
+      "options": {
+        "A": "Người bán ấn định giá sản phẩm.",
+        "B": "Có nhiều người bán.",
+        "C": "Người mua phải chấp nhận mức giá do thị trường xác định.",
+        "D": "Tất cả các ý trên đều là đặc điểm của một thị trường cạnh tranh hoàn hảo."
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 92,
+      "number": 92,
+      "printedPage": 10,
+      "pdfPage": 10,
+      "stem": "Độc quyền là thị trường chỉ có một",
+      "options": {
+        "A": "hoặc một vài người bán, và người bán đó là người chấp nhận giá.",
+        "B": "hoặc một vài người bán, và người bán đó ấn định giá.",
+        "C": "hoặc một vài người mua, và người mua đó là người chấp nhận giá.",
+        "D": "hoặc một vài người mua, và người mua đó ấn định giá"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 93,
+      "number": 93,
+      "printedPage": 10,
+      "pdfPage": 10,
+      "stem": "Giả sử cầu về một hàng hóa giảm và đồng thời cung hàng hóa đó giảm. Điều gì sẽ xảy ra trên thị trường hàng hóa này?",
+      "options": {
+        "A": "Giá cân bằng sẽ giảm, nhưng tác động lên sản lượng cân bằng là không xác định.",
+        "B": "Giá cân bằng sẽ tăng, nhưng tác động lên sản lượng cân bằng là không xác định.",
+        "C": "Sản lượng cân bằng sẽ giảm, nhưng tác động lên giá cân bằng là không xác định.",
+        "D": "Sản lượng cân bằng sẽ tăng, nhưng tác động lên giá cân bằng là không xác định."
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 94,
+      "number": 94,
+      "printedPage": 10,
+      "pdfPage": 10,
+      "stem": "Giả sử hoa cát tường hiện được bán với giá $40 một tá, nhưng giá cân bằng của cát tường là $30 một tá. Ta kỳ vọng sẽ có",
+      "options": {
+        "A": "thiếu hụt và giá thị trường của hoa hồng tăng.",
+        "B": "thiếu hụt và giá thị trường của hoa hồng giảm.",
+        "C": "dư thừa và giá thị trường của hoa hồng tăng.",
+        "D": "dư thừa và giá thị trường của hoa hồng giảm."
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 95,
+      "number": 95,
+      "printedPage": 10,
+      "pdfPage": 10,
+      "stem": "Hình thức cạnh tranh cao nhất được gọi là",
+      "options": {
+        "A": "cạnh tranh tuyệt đối.",
+        "B": "cạnh tranh khốc liệt.",
+        "C": "cạnh tranh hoàn hảo.",
+        "D": "cạnh tranh thị trường."
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 96,
+      "number": 96,
+      "printedPage": 10,
+      "pdfPage": 10,
+      "stem": "Khi giá của một hàng hóa cao hơn giá cân bằng,",
+      "options": {
+        "A": "sẽ xuất hiện thiếu hụt.",
+        "B": "người mua mong muốn mua nhiều hơn lượng được sản xuất.",
+        "C": "người bán mong muốn sản xuất và bán nhiều hơn lượng mà người mua muốn mua.",
+        "D": "lượng cầu vượt quá lượng cung."
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 97,
+      "number": 97,
+      "printedPage": 10,
+      "pdfPage": 10,
+      "stem": "Nếu cầu về một sản phẩm tăng, ta kỳ vọng giá cân bằng",
+      "options": {
+        "A": "tăng và sản lượng cân bằng giảm.",
+        "B": "giảm và sản lượng cân bằng tăng.",
+        "C": "tăng và sản lượng cân bằng cùng tăng.",
+        "D": "giảm và sản lượng cân bằng cùng giảm."
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 98,
+      "number": 98,
+      "printedPage": 10,
+      "pdfPage": 10,
+      "stem": "Nếu có thiếu hụt lao động nông nghiệp, ta kỳ vọng",
+      "options": {
+        "A": "tiền công của lao động nông nghiệp tăng.",
+        "B": "tiền công của lao động nông nghiệp giảm.",
+        "C": "giá nông sản giảm.",
+        "D": "cầu về các hàng hóa thay thế cho lao động nông nghiệp giảm."
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 99,
+      "number": 99,
+      "printedPage": 10,
+      "pdfPage": 10,
+      "stem": "Nếu cung về một sản phẩm tăng, ta kỳ vọng giá cân bằng",
+      "options": {
+        "A": "tăng và sản lượng cân bằng giảm.",
+        "B": "giảm và sản lượng cân bằng tăng.",
+        "C": "và sản lượng cân bằng cùng tăng.",
+        "D": "và sản lượng cân bằng cùng giảm."
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 100,
+      "number": 100,
+      "printedPage": 10,
+      "pdfPage": 10,
+      "stem": "Nếu thị trường có dư thừa, thì ta biết rằng giá thực tế",
+      "options": {
+        "A": "cao hơn giá cân bằng, và lượng cung lớn hơn lượng cầu.",
+        "B": "cao hơn giá cân bằng, và lượng cầu lớn hơn lượng cung.",
+        "C": "thấp hơn giá cân bằng, và lượng cầu lớn hơn lượng cung.",
+        "D": "thấp hơn giá cân bằng, và lượng cung lớn hơn lượng cầu."
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 101,
+      "number": 101,
+      "printedPage": 10,
+      "pdfPage": 10,
+      "stem": "Phần lớn các thị trường trong nền kinh tế là",
+      "options": {
+        "A": "những thị trường trong đó người bán, chứ không phải người mua, kiểm soát giá sản phẩm.",
+        "B": "những thị trường trong đó người mua, chứ không phải người bán, kiểm soát giá sản phẩm.",
+        "C": "cạnh tranh hoàn hảo.",
+        "D": "có tính cạnh tranh cao."
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 102,
+      "number": 102,
+      "printedPage": 11,
+      "pdfPage": 11,
+      "stem": "Phát biểu nào sau đây là đúng?",
+      "options": {
+        "A": "Người mua quyết định cung, còn người bán quyết định cầu.",
+        "B": "Người mua quyết định cầu, còn người bán quyết định cung.",
+        "C": "Người mua quyết định cả cầu lẫn cung.",
+        "D": "Người bán quyết định cả cầu lẫn cung."
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 103,
+      "number": 103,
+      "printedPage": 11,
+      "pdfPage": 11,
+      "stem": "Sân vận động bóng bầu dục của một trường đại học chưa bao giờ đầy quá một nửa trong các trận đấu. Điều này cho thấy",
+      "options": {
+        "A": "giá vé cao hơn giá cân bằng.",
+        "B": "giá vé thấp hơn giá cân bằng.",
+        "C": "giá vé bằng giá cân bằng.",
+        "D": "không cho biết điều gì về giá cân bằng."
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 104,
+      "number": 104,
+      "printedPage": 11,
+      "pdfPage": 11,
+      "stem": "Sự kiện nào sau đây chắc chắn làm giá cân bằng giảm?",
+      "options": {
+        "A": "cầu tăng và cung giảm",
+        "B": "cầu và cung cùng giảm",
+        "C": "cầu giảm và cung tăng",
+        "D": "cầu và cung cùng tăng"
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 105,
+      "number": 105,
+      "printedPage": 11,
+      "pdfPage": 11,
+      "stem": "Sự kiện nào sau đây chắc chắn làm sản lượng cân bằng giảm?",
+      "options": {
+        "A": "cầu tăng và cung giảm",
+        "B": "cầu và cung cùng giảm",
+        "C": "cầu giảm và cung tăng",
+        "D": "cầu và cung cùng tăng"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 106,
+      "number": 106,
+      "printedPage": 11,
+      "pdfPage": 11,
+      "stem": "Sự kiện nào sau đây chắc chắn làm sản lượng cân bằng tăng?",
+      "options": {
+        "A": "cầu tăng và cung giảm",
+        "B": "cầu và cung cùng giảm",
+        "C": "cầu giảm và cung tăng",
+        "D": "cầu và cung cùng tăng"
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 107,
+      "number": 107,
+      "printedPage": 11,
+      "pdfPage": 11,
+      "stem": "Tại mức giá cân bằng, lượng hàng hóa mà người mua sẵn lòng và có khả năng mua",
+      "options": {
+        "A": "lớn hơn lượng mà người bán sẵn lòng và có khả năng bán",
+        "B": "đúng bằng lượng mà người bán sẵn lòng bán và có khả năng bán",
+        "C": "nhỏ hơn lượng mà người bán sẵn lòng và có khả năng bán",
+        "D": "không câu nào đúng"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 108,
+      "number": 108,
+      "printedPage": 11,
+      "pdfPage": 11,
+      "stem": "Thị trường cạnh tranh là thị trường trong đó",
+      "options": {
+        "A": "một người điều hành đấu giá giúp ấn định giá và sắp xếp việc bán hàng.",
+        "B": "chỉ có một vài người bán.",
+        "C": "các lực cung và cầu không có tác dụng.",
+        "D": "không có người mua hay người bán riêng lẻ nào có tác động đáng kể đến giá thị trường."
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 109,
+      "number": 109,
+      "printedPage": 11,
+      "pdfPage": 11,
+      "stem": "Thị trường nào sau đây ít có khả năng là thị trường cạnh tranh nhất?",
+      "options": {
+        "A": "kem",
+        "B": "đậu tương",
+        "C": "truyền hình cáp",
+        "D": "nhà ở mới"
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 110,
+      "number": 110,
+      "printedPage": 11,
+      "pdfPage": 11,
+      "stem": "Trên các thị trường cạnh tranh, người mua",
+      "options": {
+        "A": "là người chấp nhận giá, còn người bán là người định giá.",
+        "B": "là người định giá, còn người bán là người chấp nhận giá.",
+        "C": "và người bán đều là người chấp nhận giá.",
+        "D": "và người bán đều là người định giá."
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 111,
+      "number": 111,
+      "printedPage": 11,
+      "pdfPage": 11,
+      "stem": "Trên một thị trường cạnh tranh, giá của một sản phẩm",
+      "options": {
+        "A": "do người mua quyết định, còn lượng sản phẩm được sản xuất do người bán quyết định.",
+        "B": "do người bán quyết định, còn lượng sản phẩm được sản xuất do người mua quyết định.",
+        "C": "và lượng sản phẩm được sản xuất đều do người bán quyết định.",
+        "D": "Không có ý nào ở trên đúng"
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 112,
+      "number": 112,
+      "printedPage": 11,
+      "pdfPage": 11,
+      "stem": "Trên một thị trường cạnh tranh, lượng sản phẩm được sản xuất và giá của sản phẩm do ai quyết định?",
+      "options": {
+        "A": "người mua.",
+        "B": "người bán.",
+        "C": "cả người mua lẫn người bán.",
+        "D": "Không có ý ở trên đúng."
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 113,
+      "number": 113,
+      "printedPage": 12,
+      "pdfPage": 12,
+      "stem": "Trên thị trường, giá dịch chuyển về mức cân bằng là do",
+      "options": {
+        "A": "các tác động của cả người mua và người bán.",
+        "B": "các quy định của chính phủ đối với những người tham gia thị trường.",
+        "C": "sự cạnh tranh gia tăng giữa những người bán.",
+        "D": "khả năng của người mua trong việc tác động đến kết quả thị trường"
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 114,
+      "number": 114,
+      "printedPage": 12,
+      "pdfPage": 12,
+      "stem": "Trường hợp nào sau đây là ví dụ về một thị trường?",
+      "options": {
+        "A": "một trạm xăng",
+        "B": "một buổi bán đồ cũ tại nhà",
+        "C": "một tiệm cắt tóc",
+        "D": "Tất cả các ý trên đều là ví dụ về thị trường"
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 115,
+      "number": 115,
+      "printedPage": 12,
+      "pdfPage": 12,
+      "stem": "Yếu tố nào sau đây sẽ làm giá giảm?",
+      "options": {
+        "A": "cung giảm",
+        "B": "cầu tăng",
+        "C": "dư thừa hàng hóa",
+        "D": "thiếu hụt hàng hóa"
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 116,
+      "number": 116,
+      "printedPage": 12,
+      "pdfPage": 12,
+      "stem": "Bạn rất thích bơ đậu phộng. Bạn nghe tin tức rằng 35% sản lượng đậu phộng đã bị hạn hán phá hủy và điều này sẽ khiến giá đậu phộng tăng gấp đôi vào cuối năm. Do đó, cầu của bạn về bơ đậu phộng",
+      "options": {
+        "A": "sẽ tăng nhưng không phải cho đến cuối năm.",
+        "B": "tăng ngay hôm nay.",
+        "C": "giảm khi bạn tìm kiếm một hàng hóa thay thế.",
+        "D": "dịch chuyển sang trái ngay hôm nay."
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 117,
+      "number": 117,
+      "printedPage": 12,
+      "pdfPage": 12,
+      "stem": "Cầu đối với một hàng hóa hay dịch vụ được quyết định bởi",
+      "options": {
+        "A": "những người mua hàng hóa hay dịch vụ đó.",
+        "B": "chính phủ.",
+        "C": "những người bán hàng hóa hay dịch vụ đó.",
+        "D": "cả những người mua lẫn những người bán hàng hóa hay dịch vụ đó."
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 118,
+      "number": 118,
+      "printedPage": 12,
+      "pdfPage": 12,
+      "stem": "Công nhân tại một nhà máy lắp ráp xe đạp hiện đang nhận mức lương tối thiểu bắt buộC. Nếu chính phủ liên bang tăng mức lương tối thiểu thêm 1,00 đô la mỗi giờ, thì nhiều khả năng",
+      "options": {
+        "A": "cầu đối với công nhân lắp ráp xe đạp sẽ tăng.",
+        "B": "đường cung xe đạp sẽ dịch chuyển sang phải.",
+        "C": "đường cung xe đạp sẽ dịch chuyển sang trái.",
+        "D": "doanh nghiệp phải tăng sản lượng để duy trì mức lợi nhuận."
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 119,
+      "number": 119,
+      "printedPage": 12,
+      "pdfPage": 12,
+      "stem": "Điều gì sẽ xảy ra trên thị trường xăng ngay bây giờ nếu người mua kỳ vọng giá xăng sẽ cao hơn trong tương lai gần?",
+      "options": {
+        "A": "Cầu về xăng sẽ tăng.",
+        "B": "Cầu về xăng sẽ giảm.",
+        "C": "Cầu về xăng sẽ không bị ảnh hưởng.",
+        "D": "Cung xăng sẽ tăng."
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 120,
+      "number": 120,
+      "printedPage": 12,
+      "pdfPage": 12,
+      "stem": "Đường cầu cà phê dịch chuyển",
+      "options": {
+        "A": "chỉ khi thu nhập thay đổi.",
+        "B": "khi một yếu tố quyết định cầu về cà phê, không phải là giá cà phê, thay đổi.",
+        "C": "khi giá cà phê thay đổi.",
+        "D": "Cả b và c đều đúng."
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 121,
+      "number": 121,
+      "printedPage": 12,
+      "pdfPage": 12,
+      "stem": "Đường cầu của một hàng hóa là đường biểu diễn mối quan hệ giữa",
+      "options": {
+        "A": "giá và lượng cầu.",
+        "B": "thu nhập và lượng cầu.",
+        "C": "lượng cầu và lượng cung.",
+        "D": "giá và thu nhập."
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 122,
+      "number": 122,
+      "printedPage": 12,
+      "pdfPage": 12,
+      "stem": "Đường cầu xăng hiện tại có thể dịch chuyển khi có sự thay đổi của",
+      "options": {
+        "A": "giá xăng hiện tại.",
+        "B": "giá xăng kỳ vọng trong tương lai.",
+        "C": "số lượng người bán xăng.",
+        "D": "Tất cả các phương án trên đều đúng."
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 123,
+      "number": 123,
+      "printedPage": 12,
+      "pdfPage": 12,
+      "stem": "Đường cung bếp nướng than dịch chuyển",
+      "options": {
+        "A": "chỉ khi công nghệ sản xuất thay đổi.",
+        "B": "khi một yếu tố quyết định cung bếp nướng than, không phải là giá của chính nó thay đổi.",
+        "C": "không câu nào đúng.",
+        "D": "chỉ khi số lượng người bán bếp nướng than di động thay đổi."
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 124,
+      "number": 124,
+      "printedPage": 13,
+      "pdfPage": 13,
+      "stem": "Giá của một hàng hóa giảm sẽ làm",
+      "options": {
+        "A": "tăng cung.",
+        "B": "giảm cung.",
+        "C": "tăng lượng cung.",
+        "D": "giảm lượng cung."
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 125,
+      "number": 125,
+      "printedPage": 13,
+      "pdfPage": 13,
+      "stem": "Giá pin tăng sẽ dẫn đến",
+      "options": {
+        "A": "sự tăng cầu về đèn pin.",
+        "B": "sự giảm cầu về đèn pin.",
+        "C": "sự tăng cầu về pin.",
+        "D": "sự giảm cầu về pin."
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 126,
+      "number": 126,
+      "printedPage": 13,
+      "pdfPage": 13,
+      "stem": "Giả sử giá cao su giảm đồng thời với một tiến bộ trong công nghệ sản xuất lốp xe. Kết quả của hai sự kiện này là cầu về lốp xe",
+      "options": {
+        "A": "giảm, và cung lốp xe tăng.",
+        "B": "không bị ảnh hưởng, và cung lốp xe giảm.",
+        "C": "không bị ảnh hưởng, và cung lốp xe tăng.",
+        "D": "Không phương án nào ở trên nhất thiết đúng."
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 127,
+      "number": 127,
+      "printedPage": 13,
+      "pdfPage": 13,
+      "stem": "Giả sử sự giảm giá của hàng hóa X làm số đơn vị hàng hóa Y được cầu giảm đi. Điều này hàm ý X và Y là",
+      "options": {
+        "A": "hàng hóa bổ sung.",
+        "B": "hàng hóa thông thường.",
+        "C": "hàng hóa thứ cấp.",
+        "D": "hàng hóa thay thế."
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 128,
+      "number": 128,
+      "printedPage": 13,
+      "pdfPage": 13,
+      "stem": "Giả sử thị trường bóng tennis là cạnh tranh hoàn hảo. Khi một nhà sản xuất bóng tennis rút khỏi thị trường,",
+      "options": {
+        "A": "giá bóng tennis tăng lên.",
+        "B": "giá bóng tennis giảm xuống.",
+        "C": "giá bóng tennis không thay đổi.",
+        "D": "không còn thị trường bóng tennis nữa."
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 129,
+      "number": 129,
+      "printedPage": 13,
+      "pdfPage": 13,
+      "stem": "Hai hàng hóa là hàng hóa bổ sung khi sự giảm giá của một hàng hóa",
+      "options": {
+        "A": "làm giảm lượng cầu về hàng hóa kia.",
+        "B": "làm giảm cầu về hàng hóa kia.",
+        "C": "làm tăng lượng cầu về hàng hóa kia.",
+        "D": "làm tăng cầu về hàng hóa kia."
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 130,
+      "number": 130,
+      "printedPage": 13,
+      "pdfPage": 13,
+      "stem": "Hai hàng hóa là hàng hóa thay thế khi sự giảm giá của một hàng hóa",
+      "options": {
+        "A": "làm giảm cầu về hàng hóa kia.",
+        "B": "làm giảm lượng cầu về hàng hóa kia.",
+        "C": "làm tăng cầu về hàng hóa kia.",
+        "D": "làm tăng lượng cầu về hàng hóa kia."
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 131,
+      "number": 131,
+      "printedPage": 13,
+      "pdfPage": 13,
+      "stem": "Khi giá của một hàng hóa hay dịch vụ thay đổi,",
+      "options": {
+        "A": "đường cầu dịch chuyển theo chiều ngược lại.",
+        "B": "đường cung dịch chuyển theo chiều ngược lại.",
+        "C": "đường cung dịch chuyển theo cùng chiều.",
+        "D": "có sự di chuyển dọc theo một đường cung cho trước"
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 132,
+      "number": 132,
+      "printedPage": 13,
+      "pdfPage": 13,
+      "stem": "Minh Đức tải 7 bài hát mỗi tháng khi giá là 1,11 đô la một bài và tải 10 bài hát mỗi tháng khi giá là 0,99 đô la một bài. Hành vi của Đức minh họa quy luật",
+      "options": {
+        "A": "giá.",
+        "B": "cung.",
+        "C": "cầu.",
+        "D": "thu nhập."
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 133,
+      "number": 133,
+      "printedPage": 13,
+      "pdfPage": 13,
+      "stem": "Minh Kha được thăng chức, làm thu nhập của cô tăng lên. Ta kỳ vọng cầu của Kha về",
+      "options": {
+        "A": "mỗi hàng hóa cô mua sẽ không thay đổi.",
+        "B": "các hàng hóa thông thường sẽ giảm.",
+        "C": "các hàng hóa thay thế sẽ tăng.",
+        "D": "các hàng hóa thứ cấp sẽ giảm."
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 134,
+      "number": 134,
+      "printedPage": 13,
+      "pdfPage": 13,
+      "stem": "Mỗi yếu tố sau đây đều là yếu tố quyết định cầu, ngoại trừ",
+      "options": {
+        "A": "thị hiếu.",
+        "B": "công nghệ sản xuất.",
+        "C": "kỳ vọng.",
+        "D": "giá của các hàng hóa liên quan."
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 135,
+      "number": 135,
+      "printedPage": 13,
+      "pdfPage": 13,
+      "stem": "Một mùa hè rất nóng sẽ làm",
+      "options": {
+        "A": "đường cầu nước chanh dịch chuyển sang trái.",
+        "B": "cầu về máy điều hòa không khí giảm.",
+        "C": "cầu về áo khoác giảm.",
+        "D": "di chuyển xuống dưới và sang phải dọc theo đường cầu áo ba lỗ."
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 136,
+      "number": 136,
+      "printedPage": 14,
+      "pdfPage": 15,
+      "stem": "Một nhóm người mua và người bán của một hàng hóa hay dịch vụ cụ thể được gọi là",
+      "options": {
+        "A": "liên minh.",
+        "B": "nền kinh tế.",
+        "C": "thị trường.",
+        "D": "cạnh tranh"
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 137,
+      "number": 137,
+      "printedPage": 14,
+      "pdfPage": 15,
+      "stem": "Một ví dụ điển hình về hàng hóa bổ sung đối với hầu hết mọi người là",
+      "options": {
+        "A": "xuồng cano và mái chèo.",
+        "B": "xe trượt tuyết và ghế sofa.",
+        "C": "cà phê và trà.",
+        "D": "bóng tennis và bóng rổ."
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 138,
+      "number": 138,
+      "printedPage": 14,
+      "pdfPage": 15,
+      "stem": "Một ví dụ điển hình về hàng hóa thay thế đối với hầu hết mọi người là",
+      "options": {
+        "A": "bàn và ghế.",
+        "B": "xe đạp và mũ bảo hiểm.",
+        "C": "nước ép táo và nước ép cam.",
+        "D": "cà phê và đường."
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 139,
+      "number": 139,
+      "printedPage": 14,
+      "pdfPage": 15,
+      "stem": "Một ví dụ điển hình về hàng hóa thay thế đối với hầu hết mọi người là",
+      "options": {
+        "A": "bơ đậu phộng và mứt.",
+        "B": "bóng tennis và vợt tennis.",
+        "C": "tivi và dịch vụ thuê bao truyền hình cáp.",
+        "D": "bút chì và bút mực."
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 140,
+      "number": 140,
+      "printedPage": 14,
+      "pdfPage": 15,
+      "stem": "Nếu cầu về một hàng hóa giảm khi thu nhập giảm thì hàng hóa đó được gọi là",
+      "options": {
+        "A": "hàng hóa thông thường.",
+        "B": "hàng hóa phổ thông.",
+        "C": "hàng hóa xa xỉ.",
+        "D": "hàng hóa thứ cấp."
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 141,
+      "number": 141,
+      "printedPage": 14,
+      "pdfPage": 15,
+      "stem": "Nếu những người bán kỳ vọng giá giỏ đan sẽ cao hơn trong tương lai gần thì",
+      "options": {
+        "A": "cung giỏ đan hiện tại sẽ tăng.",
+        "B": "cung giỏ đan hiện tại sẽ giảm.",
+        "C": "cung giỏ đan hiện tại sẽ không bị ảnh hưởng.",
+        "D": "cầu về giỏ đan sẽ giảm."
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 142,
+      "number": 142,
+      "printedPage": 14,
+      "pdfPage": 15,
+      "stem": "Nếu sách giáo khoa và sách hướng dẫn học tập là hàng hóa bổ sung thì sự tăng giá sách giáo khoa sẽ dẫn đến",
+      "options": {
+        "A": "bán được nhiều sách giáo khoa hơn.",
+        "B": "bán được nhiều sách hướng dẫn học tập hơn.",
+        "C": "bán được ít sách hướng dẫn học tập hơn.",
+        "D": "không có sự khác biệt về lượng bán của cả hai hàng hóa."
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 143,
+      "number": 143,
+      "printedPage": 14,
+      "pdfPage": 15,
+      "stem": "Nếu sự giảm thu nhập làm tăng cầu về một hàng hóa thì hàng hóa đó là",
+      "options": {
+        "A": "hàng hóa thay thế.",
+        "B": "hàng hóa bổ sung.",
+        "C": "hàng hóa thông thường.",
+        "D": "hàng hóa thứ cấp."
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 144,
+      "number": 144,
+      "printedPage": 14,
+      "pdfPage": 15,
+      "stem": "Nếu Thành kỳ vọng sẽ có thu nhập cao hơn vào tháng sau, anh ta có thể chọn",
+      "options": {
+        "A": "tiết kiệm nhiều hơn hiện tại và chi tiêu ít hơn từ thu nhập hiện tại cho hàng hóa và dịch vụ.",
+        "B": "tiết kiệm ít hơn hiện tại và chi tiêu nhiều hơn từ thu nhập hiện tại cho hàng hóa và dịch vụ.",
+        "C": "giảm cầu hiện tại của mình về hàng hóa và dịch vụ.",
+        "D": "di chuyển dọc theo các đường cầu hiện tại của mình về hàng hóa và dịch vụ."
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 145,
+      "number": 145,
+      "printedPage": 14,
+      "pdfPage": 15,
+      "stem": "Nếu thu nhập của Minh An giảm, ta kỳ vọng cầu của An về",
+      "options": {
+        "A": "mỗi hàng hóa anh ta mua sẽ không thay đổi.",
+        "B": "các hàng hóa thông thường sẽ giảm.",
+        "C": "các hàng hóa xa xỉ sẽ tăng.",
+        "D": "các hàng hóa thứ cấp sẽ giảm."
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 146,
+      "number": 146,
+      "printedPage": 14,
+      "pdfPage": 15,
+      "stem": "Sự di chuyển dọc theo đường cung có thể do sự thay đổi của",
+      "options": {
+        "A": "công nghệ sản xuất.",
+        "B": "giá các yếu tố đầu vào.",
+        "C": "kỳ vọng về giá trong tương lai.",
+        "D": "giá của chính hàng hóa hay dịch vụ được cung ứng."
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 147,
+      "number": 147,
+      "printedPage": 14,
+      "pdfPage": 15,
+      "stem": "Sự kiện nào sau đây có thể làm tăng cung quạt trần?",
+      "options": {
+        "A": "Số lượng người bán quạt trần tăng lên.",
+        "B": "Giá máy điều hòa không khí tăng, và người tiêu dùng coi máy điều hòa và quạt trần là hàng hóa thay thế.",
+        "C": "Giá động cơ dùng để vận hành quạt trần tăng.",
+        "D": "Tất cả các phương án trên đều đúng."
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 148,
+      "number": 148,
+      "printedPage": 15,
+      "pdfPage": 14,
+      "stem": "Trong một thị trường cạnh tranh, mỗi người bán chỉ có khả năng kiểm soát hạn chế đối với giá sản phẩm của mình vì",
+      "options": {
+        "A": "những người bán khác đang cung cấp các sản phẩm tương tự.",
+        "B": "người mua có sức kiểm soát giá lớn hơn người bán.",
+        "C": "các thị trường này chịu sự điều tiết chặt chẽ của chính phủ.",
+        "D": "những người bán thường thỏa thuận một mức giá chung để mỗi người đều đạt được lợi nhuận thỏa đáng."
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 149,
+      "number": 149,
+      "printedPage": 15,
+      "pdfPage": 14,
+      "stem": "Yếu tố nào sau đây có thể làm đường cầu của một hàng hóa thứ cấp dịch chuyển sang trái?",
+      "options": {
+        "A": "sự giảm thu nhập",
+        "B": "sự tăng giá của một hàng hóa thay thế",
+        "C": "sự tăng giá của một hàng hóa bổ sung",
+        "D": "Không phương án nào ở trên đúng."
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 150,
+      "number": 150,
+      "printedPage": 15,
+      "pdfPage": 14,
+      "stem": "Yếu tố nào sau đây có thể làm đường cung của một hàng hóa thứ cấp (hàng hóa cấp thấp) dịch chuyển sang phải?",
+      "options": {
+        "A": "sự tăng giá các yếu tố đầu vào",
+        "B": "sự giảm thu nhập của người tiêu dùng",
+        "C": "sự cải tiến công nghệ sản xuất làm cho việc sản xuất hàng hóa đó có lợi nhuận hơn",
+        "D": "sự giảm số lượng người bán trên thị trường"
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 151,
+      "number": 151,
+      "printedPage": 15,
+      "pdfPage": 14,
+      "stem": "Yếu tố nào sau đây gây ra sự di chuyển dọc theo đường cung bánh quy bơ?",
+      "options": {
+        "A": "sự cải tiến công nghệ của máy trộn công nghiệp",
+        "B": "sự giảm giá của bánh quy bơ",
+        "C": "sự tăng giá của bột làm bánh",
+        "D": "Tất cả các phương án trên đều đúng."
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 152,
+      "number": 152,
+      "printedPage": 15,
+      "pdfPage": 14,
+      "stem": "Yếu tố nào sau đây không ảnh hưởng đến đường cầu của một cá nhân?",
+      "options": {
+        "A": "kỳ vọng",
+        "B": "thu nhập",
+        "C": "giá của các hàng hóa liên quan",
+        "D": "số lượng người mua"
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 153,
+      "number": 153,
+      "printedPage": 15,
+      "pdfPage": 14,
+      "stem": "Yếu tố nào sau đây không được giữ nguyên trong một biểu cung?",
+      "options": {
+        "A": "công nghệ sản xuất",
+        "B": "giá của chính hàng hóa đó",
+        "C": "giá các yếu tố đầu vào",
+        "D": "kỳ vọng"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 154,
+      "number": 154,
+      "printedPage": 15,
+      "pdfPage": 14,
+      "stem": "Yếu tố nào sau đây không làm dịch chuyển đường cung máy nghe nhạc mp3?",
+      "options": {
+        "A": "sự tăng giá máy nghe nhạc mp3",
+        "B": "sự giảm số lượng người bán máy nghe nhạc mp3",
+        "C": "sự tăng giá nhựa, một yếu tố đầu vào trong sản xuất máy nghe nhạc mp3",
+        "D": "sự cải tiến công nghệ dùng để sản xuất máy nghe nhạc mp3"
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 155,
+      "number": 155,
+      "printedPage": 15,
+      "pdfPage": 14,
+      "stem": "Yếu tố nào sau đây làm dịch chuyển đường cầu xăng sang phải?",
+      "options": {
+        "A": "sự giảm giá xăng",
+        "B": "sự tăng thu nhập của người tiêu dùng, giả sử xăng là hàng hóa thông thường",
+        "C": "sự tăng giá ô tô, một hàng hóa bổ sung của xăng",
+        "D": "sự giảm giá xăng kỳ vọng trong tương lai"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 156,
+      "number": 156,
+      "printedPage": 15,
+      "pdfPage": 14,
+      "stem": "“Bàn tay vô hình” đề cập đến",
+      "options": {
+        "A": "việc thị trường dẫn dắt tư lợi của những người tham gia thị trường theo hướng thúc đẩy phúc lợi kinh tế chung.",
+        "B": "thực tế là các nhà hoạch định xã hội đôi khi phải can thiệp, ngay cả trên các thị trường cạnh tranh hoàn hảo, để làm cho các thị trường đó hiệu quả hơn.",
+        "C": "sự bình đẳng là kết quả của việc các lực lượng thị trường phân bổ hàng hóa được sản xuất trên thị trường.",
+        "D": "sự tối đa hóa thặng dư tiêu dùng một cách tự động trên các thị trường tự do."
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 157,
+      "number": 157,
+      "printedPage": 15,
+      "pdfPage": 14,
+      "stem": "“Bàn tay vô hình” là",
+      "options": {
+        "A": "thuật ngữ dùng để mô tả hệ thống phúc lợi ở Hoa Kỳ.",
+        "B": "một khái niệm do Adam Smith phát triển để mô tả những ưu điểm của thị trường tự do.",
+        "C": "một khái niệm do J.M. Keynes sử dụng để mô tả vai trò của chính phủ trong việc dẫn dắt sự phân bổ nguồn lực trong nền kinh tế.",
+        "D": "một thuật ngữ mà một số nhà kinh tế dùng để đặc trưng hóa vai trò của chính phủ trong nền kinh tế — không thể tránh khỏi nhưng vô hình."
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 158,
+      "number": 158,
+      "printedPage": 16,
+      "pdfPage": 16,
+      "stem": "Các nhà kinh tế thường đo lường hiệu quả thị trường bằng",
+      "options": {
+        "A": "giá mà người mua phải trả.",
+        "B": "lượng cung của người bán.",
+        "C": "tổng thặng dư.",
+        "D": "lợi nhuận của doanh nghiệp."
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 159,
+      "number": 159,
+      "printedPage": 16,
+      "pdfPage": 16,
+      "stem": "TẠI ĐIỂM CÂN BẰNG, THẶNG DƯ TIÊU DÙNG LÀ",
+      "options": {
+        "A": "24",
+        "B": "36",
+        "C": "48",
+        "D": "42"
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": {
+        "caption": "Bảng số liệu này áp dụng các câu 159-161",
+        "headers": [
+          "Giá",
+          "Lượng cầu",
+          "Lượng cung"
+        ],
+        "rows": [
+          [
+            "$12.00",
+            "0",
+            "36"
+          ],
+          [
+            "$10.00",
+            "3",
+            "30"
+          ],
+          [
+            "$ 8.00",
+            "6",
+            "24"
+          ],
+          [
+            "$ 6.00",
+            "9",
+            "18"
+          ],
+          [
+            "$ 4.00",
+            "12",
+            "12"
+          ],
+          [
+            "$ 2.00",
+            "15",
+            "6"
+          ],
+          [
+            "$ 0.00",
+            "18",
+            "0"
+          ]
+        ]
+      },
+      "chart": null,
+      "sharedContext": "Bảng số liệu này áp dụng các câu 159-161"
+    },
+    {
+      "id": 160,
+      "number": 160,
+      "printedPage": 16,
+      "pdfPage": 16,
+      "stem": "Dựa vào bảng thông tin này, mức giá cân bằng được xác định là",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": {
+        "caption": "Bảng số liệu này áp dụng các câu 159-161",
+        "headers": [
+          "Giá",
+          "Lượng cầu",
+          "Lượng cung"
+        ],
+        "rows": [
+          [
+            "$12.00",
+            "0",
+            "36"
+          ],
+          [
+            "$10.00",
+            "3",
+            "30"
+          ],
+          [
+            "$ 8.00",
+            "6",
+            "24"
+          ],
+          [
+            "$ 6.00",
+            "9",
+            "18"
+          ],
+          [
+            "$ 4.00",
+            "12",
+            "12"
+          ],
+          [
+            "$ 2.00",
+            "15",
+            "6"
+          ],
+          [
+            "$ 0.00",
+            "18",
+            "0"
+          ]
+        ]
+      },
+      "chart": null,
+      "sharedContext": "Bảng số liệu này áp dụng các câu 159-161"
+    },
+    {
+      "id": 161,
+      "number": 161,
+      "printedPage": 16,
+      "pdfPage": 16,
+      "stem": "TẠI ĐIỂM CÂN BẰNG, TỔNG THẶNG DƯ LÀ",
+      "options": {
+        "A": "44",
+        "B": "52",
+        "C": "62",
+        "D": "72"
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": {
+        "caption": "Bảng số liệu này áp dụng các câu 159-161",
+        "headers": [
+          "Giá",
+          "Lượng cầu",
+          "Lượng cung"
+        ],
+        "rows": [
+          [
+            "$12.00",
+            "0",
+            "36"
+          ],
+          [
+            "$10.00",
+            "3",
+            "30"
+          ],
+          [
+            "$ 8.00",
+            "6",
+            "24"
+          ],
+          [
+            "$ 6.00",
+            "9",
+            "18"
+          ],
+          [
+            "$ 4.00",
+            "12",
+            "12"
+          ],
+          [
+            "$ 2.00",
+            "15",
+            "6"
+          ],
+          [
+            "$ 0.00",
+            "18",
+            "0"
+          ]
+        ]
+      },
+      "chart": null,
+      "sharedContext": "Bảng số liệu này áp dụng các câu 159-161"
+    },
+    {
+      "id": 162,
+      "number": 162,
+      "printedPage": 16,
+      "pdfPage": 16,
+      "stem": "TẠI MỨC GIÁ CÂN BẰNG, THẶNG DƯ TIÊU DÙNG LÀ",
+      "options": {
+        "A": "$100",
+        "B": "$200",
+        "C": "$450",
+        "D": "$550"
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": {
+        "src": "/charts/chart_162_163.png",
+        "caption": "Đồ thị áp dụng cho các câu 162-163",
+        "width": 945,
+        "height": 563
+      },
+      "sharedContext": "Đồ thị áp dụng cho các câu 162-163"
+    },
+    {
+      "id": 163,
+      "number": 163,
+      "printedPage": 16,
+      "pdfPage": 16,
+      "stem": "TẠI MỨC GIÁ CÂN BẰNG, TỔNG THẶNG DƯ LÀ",
+      "options": {
+        "A": "$125",
+        "B": "$250",
+        "C": "$350",
+        "D": "$135"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": {
+        "src": "/charts/chart_162_163.png",
+        "caption": "Đồ thị áp dụng cho các câu 162-163",
+        "width": 945,
+        "height": 563
+      },
+      "sharedContext": "Đồ thị áp dụng cho các câu 162-163"
+    },
+    {
+      "id": 164,
+      "number": 164,
+      "printedPage": 16,
+      "pdfPage": 16,
+      "stem": "TỔNG THẶNG DƯ CÓ THỂ ĐƯỢC ĐO BẰNG DIỆN TÍCH",
+      "options": {
+        "A": "JNK",
+        "B": "JNML",
+        "C": "JRL",
+        "D": "JNL"
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": {
+        "src": "/charts/chart_164.png",
+        "caption": "Đồ thị áp dụng cho các câu 164",
+        "width": 1092,
+        "height": 1042
+      },
+      "sharedContext": "Đồ thị áp dụng cho các câu 164"
+    },
+    {
+      "id": 165,
+      "number": 165,
+      "printedPage": 17,
+      "pdfPage": 17,
+      "stem": "DIỆN TÍCH NÀO BIỂU THỊ THẶNG DƯ TIÊU DÙNG KHI GIÁ LÀ P1?",
+      "options": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": {
+        "src": "/charts/chart_165_167.png",
+        "caption": "Đồ thị áp dụng cho các câu 165-167",
+        "width": 995,
+        "height": 680
+      },
+      "sharedContext": "Đồ thị áp dụng cho các câu 165-167"
+    },
+    {
+      "id": 166,
+      "number": 166,
+      "printedPage": 17,
+      "pdfPage": 17,
+      "stem": "KHI GIÁ LÀ P1, DIỆN TÍCH C BIỂU THỊ",
+      "options": {
+        "A": "tổng thặng dư",
+        "B": "thặng dư sản xuất",
+        "C": "thặng dư tiêu dùng",
+        "D": "Lợi nhuận của nhà sản xuất"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": {
+        "src": "/charts/chart_165_167.png",
+        "caption": "Đồ thị áp dụng cho các câu 165-167",
+        "width": 995,
+        "height": 680
+      },
+      "sharedContext": "Đồ thị áp dụng cho các câu 165-167"
+    },
+    {
+      "id": 167,
+      "number": 167,
+      "printedPage": 17,
+      "pdfPage": 17,
+      "stem": "DIỆN TÍCH NÀO BIỂU THỊ TỔNG THẶNG DƯ TRÊN THỊ TRƯỜNG KHI GIÁ LÀ P1?",
+      "options": {
+        "A": "A+B-C",
+        "B": "B+C",
+        "C": "C+D",
+        "D": "A+B+C+D"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": {
+        "src": "/charts/chart_165_167.png",
+        "caption": "Đồ thị áp dụng cho các câu 165-167",
+        "width": 995,
+        "height": 680
+      },
+      "sharedContext": "Đồ thị áp dụng cho các câu 165-167"
+    },
+    {
+      "id": 168,
+      "number": 168,
+      "printedPage": 17,
+      "pdfPage": 17,
+      "stem": "NẾU GIÁ GIẢM TỪ $80 XUỐNG $70 DO ĐƯỜNG CUNG DỊCH CHUYỂN, THẶNG DƯ TIÊU DÙNG TĂNG THÊM",
+      "options": {
+        "A": "$250",
+        "B": "$450",
+        "C": "$750",
+        "D": "$550"
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [
+        "A"
+      ],
+      "complete": true,
+      "table": null,
+      "chart": {
+        "src": "/charts/chart_168_169.png",
+        "caption": "Đồ thị áp dụng các câu 168-169",
+        "width": 1025,
+        "height": 711
+      },
+      "sharedContext": "Đồ thị áp dụng các câu 168-169"
+    },
+    {
+      "id": 169,
+      "number": 169,
+      "printedPage": 17,
+      "pdfPage": 17,
+      "stem": "GIẢ SỬ CẦU TĂNG, LÀM CHO GIÁ CÂN BẰNG TĂNG TỪ $50 LÊN $70. MỨC TĂNG THẶNG DƯ SẢN XUẤT SẼ LÀ",
+      "options": {
+        "A": "$2,500",
+        "B": "$1,500",
+        "C": "$1,600",
+        "D": "$ 5.100"
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": {
+        "src": "/charts/chart_168_169.png",
+        "caption": "Đồ thị áp dụng các câu 168-169",
+        "width": 1025,
+        "height": 711
+      },
+      "sharedContext": "Đồ thị áp dụng các câu 168-169"
+    },
+    {
+      "id": 170,
+      "number": 170,
+      "printedPage": 17,
+      "pdfPage": 17,
+      "stem": "NẾU GIÁ LÀ P3, THẶNG DƯ TIÊU DÙNG SẼ ĐƯỢC BIỂU THỊ BẰNG DIỆN",
+      "options": {
+        "A": "A",
+        "B": "B",
+        "C": "A+B+C",
+        "D": "A+C"
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": {
+        "src": "/charts/chart_170_171.png",
+        "caption": "Đồ thị áp dụng cho các câu 170-171",
+        "width": 1067,
+        "height": 764
+      },
+      "sharedContext": "Đồ thị áp dụng cho các câu 170-171"
+    },
+    {
+      "id": 171,
+      "number": 171,
+      "printedPage": 17,
+      "pdfPage": 17,
+      "stem": "TẠI ĐIỂM CÂN BẰNG, TỔNG THẶNG DƯ ĐƯỢC BIỂU THỊ BẰNG DIỆN TÍCH",
+      "options": {
+        "A": "A+B+C",
+        "B": "A+B+D+F",
+        "C": "A+B+C+D+H+F",
+        "D": "A+B+C+D+H+F+G+I"
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": {
+        "src": "/charts/chart_170_171.png",
+        "caption": "Đồ thị áp dụng cho các câu 170-171",
+        "width": 1067,
+        "height": 764
+      },
+      "sharedContext": "Đồ thị áp dụng cho các câu 170-171"
+    },
+    {
+      "id": 172,
+      "number": 172,
+      "printedPage": 18,
+      "pdfPage": 18,
+      "stem": "PHÁT BIỂU NÀO SAU ĐÂY LÀ ĐÚNG?",
+      "options": {
+        "A": "Thị trường cân bằng tại Q1",
+        "B": "Tại Q2, chi phí đối với người bán vượt quá giá trị đối với người mua",
+        "C": "Tại Q4, giá trị đối với người mua nhỏ hơn chi phí đối với người bán",
+        "D": "Tại Q3, thị trường đang sản xuất quá nhiều sản lượng"
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": {
+        "src": "/charts/chart_172.png",
+        "caption": "Đồ thị áp dụng cho câu 172",
+        "width": 1042,
+        "height": 751
+      },
+      "sharedContext": null
+    },
+    {
+      "id": 173,
+      "number": 173,
+      "printedPage": 18,
+      "pdfPage": 18,
+      "stem": "tại mức giá $ 2, tổng thặng dư",
+      "options": {
+        "A": "lớn hơn mức tổng thặng dư tại mức giá cân bằng",
+        "B": "nhỏ hơn mức tổng thặng dư tại mức giá cân bằng",
+        "C": "bằng mức tổng thặng dư tại mức giá cân bằng",
+        "D": "Không có đủ thông tin để xác định điều này"
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": {
+        "caption": null,
+        "headers": [
+          "Giá",
+          "Lượng cầu",
+          "Lượng cung"
+        ],
+        "rows": [
+          [
+            "$12.00",
+            "0",
+            "36"
+          ],
+          [
+            "$10.00",
+            "3",
+            "30"
+          ],
+          [
+            "$ 8.00",
+            "6",
+            "24"
+          ],
+          [
+            "$ 6.00",
+            "9",
+            "18"
+          ],
+          [
+            "$ 4.00",
+            "12",
+            "12"
+          ],
+          [
+            "$ 2.00",
+            "15",
+            "6"
+          ],
+          [
+            "$ 0.00",
+            "18",
+            "0"
+          ]
+        ]
+      },
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 174,
+      "number": 174,
+      "printedPage": 18,
+      "pdfPage": 18,
+      "stem": "Giả sử giá cân bằng trên thị trường sản phẩm A là $5. Nếu một đạo luật nâng mức giá hợp pháp tối thiểu của sản phẩm A lên $6, thặng dư sản xuất",
+      "options": {
+        "A": "nhất thiết sẽ tăng, ngay cả khi mức giá cao hơn dẫn đến dư thừa sản phẩm A.",
+        "B": "nhất thiết sẽ giảm vì mức giá cao hơn sẽ tạo ra dư thừa sản phẩm A.",
+        "C": "có thể tăng hoặc giảm.",
+        "D": "sẽ không bị ảnh hưởng."
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [
+        "A"
+      ],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 175,
+      "number": 175,
+      "printedPage": 18,
+      "pdfPage": 18,
+      "stem": "Nếu một thị trường được phép tự do tiến tới mức giá và sản lượng cân bằng thì sự gia tăng của cung sẽ",
+      "options": {
+        "A": "làm tăng thặng dư tiêu dùng.",
+        "B": "làm giảm thặng dư tiêu dùng.",
+        "C": "không ảnh hưởng đến thặng dư tiêu dùng.",
+        "D": "Bất kỳ điều nào ở trên đều có thể xảy ra."
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 176,
+      "number": 176,
+      "printedPage": 18,
+      "pdfPage": 18,
+      "stem": "Nếu một thị trường được phép tự điều chỉnh đến mức giá và sản lượng cân bằng thì sự gia tăng của cầu sẽ",
+      "options": {
+        "A": "làm tăng thặng dư sản xuất.",
+        "B": "làm giảm thặng dư sản xuất.",
+        "C": "không ảnh hưởng đến thặng dư sản xuất.",
+        "D": "Bất kỳ điều nào ở trên đều có thể xảy ra."
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 177,
+      "number": 177,
+      "printedPage": 18,
+      "pdfPage": 18,
+      "stem": "Nước sốt cà chua và mì Ý là các hàng hóa bổ sung. Việc giá cà chua giảm sẽ",
+      "options": {
+        "A": "làm tăng thặng dư tiêu dùng trên thị trường nước sốt cà chua và làm giảm thặng dư sản xuất trên thị trường mì Ý.",
+        "B": "làm tăng thặng dư tiêu dùng trên thị trường nước sốt cà chua và làm tăng thặng dư sản xuất trên thị trường mì Ý.",
+        "C": "làm giảm thặng dư tiêu dùng trên thị trường nước sốt cà chua và làm tăng thặng dư sản xuất trên thị trường mì Ý.",
+        "D": "làm giảm thặng dư tiêu dùng trên thị trường nước sốt cà chua và làm giảm thặng dư sản xuất trên thị trường mì Ý."
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 178,
+      "number": 178,
+      "printedPage": 18,
+      "pdfPage": 18,
+      "stem": "Phát biểu nào sau đây KHÔNG đúng về một thị trường ở trạng thái cân bằng?",
+      "options": {
+        "A": "Mức giá quyết định những người mua và những người bán nào tham gia thị trường.",
+        "B": "Những người mua đánh giá hàng hóa cao hơn mức giá sẽ chọn mua hàng hóa.",
+        "C": "Những người bán có chi phí thấp hơn mức giá sẽ chọn sản xuất và bán hàng hóa.",
+        "D": "Thặng dư tiêu dùng phải có giá trị bằng thặng dư sản xuất."
+      },
+      "answer": null,
+      "answerStatus": "unmarked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 179,
+      "number": 179,
+      "printedPage": 19,
+      "pdfPage": 19,
+      "stem": "Sự khác biệt giữa hiệu quả và bình đẳng có thể được mô tả như sau:",
+      "options": {
+        "A": "Hiệu quả là tối đa hóa số lượng giao dịch giữa người mua và người bán; bình đẳng là tối đa hóa lợi ích từ thương mại giữa người mua và người bán.",
+        "B": "Hiệu quả là tối thiểu hóa giá mà người mua phải trả; bình đẳng là tối đa hóa lợi ích từ thương mại giữa người mua và người bán.",
+        "C": "Hiệu quả là tối đa hóa quy mô của chiếc bánh; bình đẳng là tạo ra một chiếc bánh có quy mô cho trước với chi phí thấp nhất có thể.",
+        "D": "Hiệu quả là tối đa hóa quy mô của chiếc bánh; bình đẳng là phân phối chiếc bánh một cách công bằng giữa các thành viên trong xã hội."
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 180,
+      "number": 180,
+      "printedPage": 19,
+      "pdfPage": 19,
+      "stem": "Thặng dư sản xuất bằng",
+      "options": {
+        "A": "giá trị đối với người mua trừ đi số tiền người mua phải trả.",
+        "B": "giá trị đối với người mua trừ đi chi phí của người bán.",
+        "C": "số tiền người bán nhận được trừ đi chi phí của người bán.",
+        "D": "số tiền người bán nhận được trừ đi số tiền người mua phải trả."
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 181,
+      "number": 181,
+      "printedPage": 19,
+      "pdfPage": 19,
+      "stem": "Thặng dư tiêu dùng bằng",
+      "options": {
+        "A": "giá trị đối với người mua trừ đi số tiền người mua phải trả.",
+        "B": "giá trị đối với người mua trừ đi chi phí của người bán.",
+        "C": "số tiền người bán nhận được trừ đi chi phí của người bán.",
+        "D": "số tiền người bán nhận được trừ đi số tiền người mua phải trả."
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 182,
+      "number": 182,
+      "printedPage": 19,
+      "pdfPage": 19,
+      "stem": "Tổng thặng dư được biểu thị bằng diện tích nằm dưới",
+      "options": {
+        "A": "đường cầu và trên mức giá.",
+        "B": "mức giá và tính đến điểm cân bằng.",
+        "C": "đường cầu và trên đường cung, tính đến sản lượng cân bằng.",
+        "D": "đường cầu và trên trục hoành, tính đến sản lượng cân bằng."
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 183,
+      "number": 183,
+      "printedPage": 19,
+      "pdfPage": 19,
+      "stem": "Tổng thặng dư là",
+      "options": {
+        "A": "tổng chi phí của người bán để cung ứng hàng hóa trừ đi tổng giá trị của hàng hóa đối với người mua so với mức giá thực tế.",
+        "B": "tổng giá trị của hàng hóa đối với người mua trừ đi chi phí của người bán để cung ứng hàng hóa so với mức giá thực tế.",
+        "C": "chênh lệch giữa thặng dư tiêu dùng và chi phí của người bán.",
+        "D": "luôn nhỏ hơn thặng dư sản xuất."
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 184,
+      "number": 184,
+      "printedPage": 19,
+      "pdfPage": 19,
+      "stem": "Tổng thặng dư trên một thị trường sẽ tăng khi chính phủ",
+      "options": {
+        "A": "đánh thuế lên thị trường đó.",
+        "B": "áp đặt giá sàn ràng buộc lên thị trường đó.",
+        "C": "gỡ bỏ giá trần ràng buộc khỏi thị trường đó.",
+        "D": "Không có phương án nào ở trên đúng."
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [
+        "B"
+      ],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 185,
+      "number": 185,
+      "printedPage": 19,
+      "pdfPage": 19,
+      "stem": "Tổng thặng dư trên một thị trường sẽ tăng khi chính phủ",
+      "options": {
+        "A": "áp đặt giá sàn ràng buộc hoặc giá trần ràng buộc lên thị trường đó.",
+        "B": "đánh thuế lên thị trường đó.",
+        "C": "Cả a và b đều đúng.",
+        "D": "Cả a và b đều không đúng."
+      },
+      "answer": null,
+      "answerStatus": "unmarked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 186,
+      "number": 186,
+      "printedPage": 19,
+      "pdfPage": 19,
+      "stem": "Phát biểu đúng về thương mại giữa các nước",
+      "options": {
+        "A": "Luôn mang lại lợi ích kinh tế (tăng tổng thặng dư) dù là xuất khẩu hay nhập khẩu",
+        "B": "Chỉ làm tăng tổng thặng dư cho bên nhập khẩu do mua được giá thế giới thấp hơn",
+        "C": "Chỉ làm tăng tổng thặng dư cho bên xuất khẩu do bán được giá thế giới cao hơn",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 187,
+      "number": 187,
+      "printedPage": 20,
+      "pdfPage": 20,
+      "stem": "THẶNG DƯ TIÊU DÙNG KHI CÓ THUẾ QUAN LÀ",
+      "options": {
+        "A": "A",
+        "B": "A+B",
+        "C": "A+C+G",
+        "D": "A + B + C + D + E + F"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": {
+        "src": "/charts/chart_187_192.png",
+        "caption": "Đồ thị áp dụng cho các câu 187-192",
+        "width": 1186,
+        "height": 799
+      },
+      "sharedContext": "Đồ thị áp dụng cho các câu 187-192"
+    },
+    {
+      "id": 188,
+      "number": 188,
+      "printedPage": 20,
+      "pdfPage": 20,
+      "stem": "KHI CÓ THUẾ QUAN, LƯỢNG ĐƯỢC NHẬP KHẨU LÀ",
+      "options": {
+        "A": "Q3 - Q1",
+        "B": "Q3 - Q2",
+        "C": "Q4 - Q1",
+        "D": "Q4 - Q2"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": {
+        "src": "/charts/chart_187_192.png",
+        "caption": "Đồ thị áp dụng cho các câu 187-192",
+        "width": 1186,
+        "height": 799
+      },
+      "sharedContext": "Đồ thị áp dụng cho các câu 187-192"
+    },
+    {
+      "id": 189,
+      "number": 189,
+      "printedPage": 20,
+      "pdfPage": 20,
+      "stem": "KHI CÓ THUẾ QUAN, GIÁ MÀ NGƯỜI MUA TRONG NƯỚC PHẢI TRẢ VÀ LƯỢNG CẦU CỦA HỌ LÀ",
+      "options": {
+        "A": "P1 và Q1",
+        "B": "P1 và Q4",
+        "C": "P2 và Q4",
+        "D": "P2 và Q3"
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": {
+        "src": "/charts/chart_187_192.png",
+        "caption": "Đồ thị áp dụng cho các câu 187-192",
+        "width": 1186,
+        "height": 799
+      },
+      "sharedContext": "Đồ thị áp dụng cho các câu 187-192"
+    },
+    {
+      "id": 190,
+      "number": 190,
+      "printedPage": 20,
+      "pdfPage": 20,
+      "stem": "KHI CÓ THƯƠNG MẠI VÀ KHÔNG CÓ THUẾ QUAN, GIÁ VÀ LƯỢNG CẦU NỘI ĐỊA LÀ",
+      "options": {
+        "A": "P1 và Q1",
+        "B": "P1 và Q4",
+        "C": "P2 và Q2",
+        "D": "P2 và Q3"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": {
+        "src": "/charts/chart_187_192.png",
+        "caption": "Đồ thị áp dụng cho các câu 187-192",
+        "width": 1186,
+        "height": 799
+      },
+      "sharedContext": "Đồ thị áp dụng cho các câu 187-192"
+    },
+    {
+      "id": 191,
+      "number": 191,
+      "printedPage": 20,
+      "pdfPage": 20,
+      "stem": "DO THUẾ QUAN, CÓ MỘT TỔN THẤT VÔ ÍCH BẰNG",
+      "options": {
+        "A": "D + F",
+        "B": "D",
+        "C": "F",
+        "D": "B + D + E + F"
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": {
+        "src": "/charts/chart_187_192.png",
+        "caption": "Đồ thị áp dụng cho các câu 187-192",
+        "width": 1186,
+        "height": 799
+      },
+      "sharedContext": "Đồ thị áp dụng cho các câu 187-192"
+    },
+    {
+      "id": 192,
+      "number": 192,
+      "printedPage": 20,
+      "pdfPage": 20,
+      "stem": "TRÊN THỊ TRƯỜNG, DIỆN TÍCH E BIỂU THỊ",
+      "options": {
+        "A": "số thu của chính phủ từ thuế quan",
+        "B": "số chi tiêu của chính phủ từ thuế quan",
+        "C": "mức giảm thặng dư tiêu dùng, so với tình huống thương mại tự do, do thuế quan",
+        "D": "mức giảm tổng thặng dư, so với tình huống thương mại tự do, do thuế quan"
+      },
+      "answer": null,
+      "answerStatus": "unmarked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": {
+        "src": "/charts/chart_187_192.png",
+        "caption": "Đồ thị áp dụng cho các câu 187-192",
+        "width": 1186,
+        "height": 799
+      },
+      "sharedContext": "Đồ thị áp dụng cho các câu 187-192"
+    },
+    {
+      "id": 193,
+      "number": 193,
+      "printedPage": 20,
+      "pdfPage": 20,
+      "stem": "KHI KHÔNG CÓ THƯƠNG MẠI, THẶNG DƯ TIÊU DÙNG LÀ",
+      "options": {
+        "A": "400 đô la và thặng dư sản xuất là 200 đô la",
+        "B": "400 đô la và thặng dư sản xuất là 800 đô la",
+        "C": "1.600 đô la và thặng dư sản xuất là 200 đô la",
+        "D": "1.600 đô la và thặng dư sản xuất là 800 đô la"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [
+        "A"
+      ],
+      "complete": true,
+      "table": null,
+      "chart": {
+        "src": "/charts/chart_193_197.png",
+        "caption": "Đồ thị áp dụng các câu 193-197",
+        "width": 1156,
+        "height": 738
+      },
+      "sharedContext": "Đồ thị áp dụng các câu 193-197"
+    },
+    {
+      "id": 194,
+      "number": 194,
+      "printedPage": 20,
+      "pdfPage": 20,
+      "stem": "KHI CÓ THƯƠNG MẠI TỰ DO, TỔNG THẶNG DƯ LÀ",
+      "options": {
+        "A": "600 đô la",
+        "B": "1.200 đô la",
+        "C": "1.800 đô la",
+        "D": "2.400 đô la"
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [
+        "B"
+      ],
+      "complete": true,
+      "table": null,
+      "chart": {
+        "src": "/charts/chart_193_197.png",
+        "caption": "Đồ thị áp dụng các câu 193-197",
+        "width": 1156,
+        "height": 738
+      },
+      "sharedContext": "Đồ thị áp dụng các câu 193-197"
+    },
+    {
+      "id": 195,
+      "number": 195,
+      "printedPage": 20,
+      "pdfPage": 20,
+      "stem": "KHI CÓ THƯƠNG MẠI VÀ THUẾ QUAN, TỔNG THẶNG DƯ LÀ",
+      "options": {
+        "A": "1.224 đô la",
+        "B": "1.416 đô la",
+        "C": "1.512 đô la",
+        "D": "1.704 đô la"
+      },
+      "answer": null,
+      "answerStatus": "unmarked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": {
+        "src": "/charts/chart_193_197.png",
+        "caption": "Đồ thị áp dụng các câu 193-197",
+        "width": 1156,
+        "height": 738
+      },
+      "sharedContext": "Đồ thị áp dụng các câu 193-197"
+    },
+    {
+      "id": 196,
+      "number": 196,
+      "printedPage": 20,
+      "pdfPage": 20,
+      "stem": "SO VỚI KẾT QUẢ THƯƠNG MẠI TỰ DO, VIỆC ÁP THUẾ QUAN",
+      "options": {
+        "A": "làm giảm nhập khẩu hàng hóa đi 16 đơn vị và làm tăng sản lượng hàng hóa sản xuất trong nước thêm 8 đơn vị",
+        "B": "làm giảm nhập khẩu hàng hóa đi 16 đơn vị và làm tăng sản lượng hàng hóa sản xuất trong nước thêm 16 đơn vị",
+        "C": "làm giảm nhập khẩu hàng hóa đi 24 đơn vị và làm tăng sản lượng hàng hóa sản xuất trong nước thêm 8 đơn vị.",
+        "D": "làm giảm nhập khẩu hàng hóa đi 24 đơn vị và làm tăng sản lượng hàng hóa trong nước thêm 24 đơn vị"
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": {
+        "src": "/charts/chart_193_197.png",
+        "caption": "Đồ thị áp dụng các câu 193-197",
+        "width": 1156,
+        "height": 738
+      },
+      "sharedContext": "Đồ thị áp dụng các câu 193-197"
+    },
+    {
+      "id": 197,
+      "number": 197,
+      "printedPage": 21,
+      "pdfPage": 22,
+      "stem": "TỔN THẤT VÔ ÍCH DO THUẾ QUAN GÂY RA LÀ",
+      "options": {
+        "A": "24 đô la",
+        "B": "72 đô la",
+        "C": "96 đô la",
+        "D": "144 đô la"
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": {
+        "src": "/charts/chart_193_197.png",
+        "caption": "Đồ thị áp dụng các câu 193-197",
+        "width": 1156,
+        "height": 738
+      },
+      "sharedContext": "Đồ thị áp dụng các câu 193-197"
+    },
+    {
+      "id": 198,
+      "number": 198,
+      "printedPage": 21,
+      "pdfPage": 22,
+      "stem": "NẾU QUỐC GIA T CHO PHÉP THƯƠNG MẠI QUỐC TẾ VÀ NẾU GIÁ ĐÀO THẾ GIỚI LÀ 5 ĐÔ LA, THÌ",
+      "options": {
+        "A": "Quốc gia T có lợi thế so sánh, so với các nước khác, trong sản xuất đào",
+        "B": "Quốc gia T sẽ nhập khẩu đào",
+        "C": "thặng dư tiêu dùng khi có thương mại lớn hơn thặng dư tiêu dùng khi không có thương mại",
+        "D": "Tất cả các phương án trên đều đúng"
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": {
+        "src": "/charts/chart_198.png",
+        "caption": "Đồ thị áp dụng cho câu 198",
+        "width": 1141,
+        "height": 650
+      },
+      "sharedContext": null
+    },
+    {
+      "id": 199,
+      "number": 199,
+      "printedPage": 21,
+      "pdfPage": 22,
+      "stem": "Phát biểu đúng về thương mại giữa các nước",
+      "options": {
+        "A": "Luôn mang lại lợi ích kinh tế (tăng tổng thặng dư) dù là xuất khẩu hay nhập khẩu",
+        "B": "Chỉ làm tăng tổng thặng dư cho bên nhập khẩu do mua được giá thế giới thấp hơn",
+        "C": "Chỉ làm tăng tổng thặng dư cho bên xuất khẩu do bán được giá thế giới cao hơn",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 200,
+      "number": 200,
+      "printedPage": 21,
+      "pdfPage": 22,
+      "stem": "Đối với một quốc gia nhỏ tên là Quốc gia Thái Bình, phương trình đường cầu nội địa về bìa các tông làQD = 200 – 2P,trong đó QD biểu thị lượng bìa các tông cầu nội địa, tính bằng tấn, và P biểu thị giá một tấn bìa các tông.• Đối với Thái Bình, phương trình đường cung nội địa về bìa các tông làQS = –60 + 3P,trong đó QS biểu thị lượng bìa các tông cung nội địa, tính bằng tấn, và P một lần nữa biểu thị giá một tấn bìa các tôngGiả sử giá bìa các tông thế giới là 45 đô la. Khi đó lợi ích mà Thái Bình thu được từ thương mại quốc tế về bìa các tông bằng",
+      "options": {
+        "A": "122,50 đô la",
+        "B": "121,50 đô la",
+        "C": "120,50 đô la",
+        "D": "212,50 đô la"
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 201,
+      "number": 201,
+      "printedPage": 21,
+      "pdfPage": 22,
+      "stem": "Đối với một quốc gia nhỏ tên là Quốc gia Thái Bình, phương trình đường cầu nội địa về bìa các tông làQD = 200 – 2P,trong đó QD biểu thị lượng bìa các tông cầu nội địa, tính bằng tấn, và P biểu thị giá một tấn bìa các tông.• Đối với Thái Bình, phương trình đường cung nội địa về bìa các tông làQS = –60 + 3P,trong đó QS biểu thị lượng bìa các tông cung nội địa, tính bằng tấn, và P một lần nữa biểu thị giá một tấn bìa các tôngGiả sử giá bìa các tông thế giới là 45 đô la và thương mại quốc tế được cho phép. Khi đó lượng cầu là",
+      "options": {
+        "A": "110 tấn bìa các tông và người sản xuất của cung 75 tấn bìa các tông",
+        "B": "110 tấn bìa các tông và người sản xuất của cung 96 tấn bìa các tông",
+        "C": "96 tấn bìa các tông và người sản xuất của cung 75 tấn bìa các tông",
+        "D": "96 tấn bìa các tông và người sản xuất của cung 96 tấn bìa các tông"
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 202,
+      "number": 202,
+      "printedPage": 21,
+      "pdfPage": 22,
+      "stem": "Đối với một quốc gia nhỏ tên là Quốc gia Thái Bình, phương trình đường cầu nội địa về bìa các tông làQD = 200 – 2P,trong đó QD biểu thị lượng bìa các tông cầu nội địa, tính bằng tấn, và P biểu thị giá một tấn bìa các tông. Phương trình đường cung nội địa về bìa các",
+      "options": {},
+      "answer": null,
+      "answerStatus": "incomplete",
+      "crossedOut": [],
+      "complete": false,
+      "incompleteReason": "Bị cắt ở cuối trang 21 do thiếu các trang 22-24 trong scanned.pdf.",
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 222,
+      "number": 222,
+      "printedPage": 25,
+      "pdfPage": 21,
+      "stem": "",
+      "options": {
+        "A": "mềm có phúc lợi tốt hơn; và phúc lợi kinh tế của Quốc gia B tăng lên.",
+        "B": "cư dân Quốc gia B sản xuất phần mềm có phúc lợi kém đi; cư dân Quốc gia B mua phần mềm có phúc lợi tốt hơn; và phúc lợi kinh tế của Quốc gia B giảm xuống.",
+        "C": "cư dân Quốc gia B sản xuất phần mềm có phúc lợi tốt hơn; cư dân Quốc gia B mua phần mềm có phúc lợi kém đi; và phúc lợi kinh tế của Quốc gia B tăng lên.",
+        "D": "cư dân Quốc gia B sản xuất phần mềm có phúc lợi tốt hơn; cư dân Quốc gia B mua phần mềm có phúc lợi kém đi; và phúc lợi kinh tế của Quốc gia B giảm xuống."
+      },
+      "answer": null,
+      "answerStatus": "incomplete",
+      "crossedOut": [],
+      "complete": false,
+      "incompleteReason": "Thiếu trang gốc 22-24 trong scanned.pdf; trang 25 chỉ còn phần cuối phương án A và các phương án B, C, D.",
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 223,
+      "number": 223,
+      "printedPage": 25,
+      "pdfPage": 21,
+      "stem": "Nếu Hoa Kỳ nhập khẩu tivi và Chính phủ Hoa Kỳ áp thuế quan đối với tivi, thì",
+      "options": {
+        "A": "tổng thặng dư trên thị trường tivi Mỹ giảm.",
+        "B": "thặng dư sản xuất trên thị trường tivi Mỹ tăng.",
+        "C": "lượng tivi nước ngoài mà Hoa Kỳ nhập khẩu giảm.",
+        "D": "Tất cả các phương án trên đều đúng."
+      },
+      "answer": null,
+      "answerStatus": "unmarked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 224,
+      "number": 224,
+      "printedPage": 25,
+      "pdfPage": 21,
+      "stem": "Phát biểu nào sau đây là đúng?",
+      "options": {
+        "A": "Thương mại tự do đem lại lợi ích cho một quốc gia khi nước đó xuất khẩu nhưng gây hại khi nước đó nhập khẩu.",
+        "B": "Việc hạn chế \"tự nguyện\" xuất khẩu lợn của Canada có lợi cho Hoa Kỳ hơn so với việc Hoa Kỳ áp thuế lên lợn xuất khẩu của Canada.",
+        "C": "Thuế quan và hạn ngạch khác nhau ở chỗ thuế quan hoạt động như một loại thuế và do đó gây ra tổn thất vô ích, còn hạn ngạch thì không gây ra tổn thất vô ích.",
+        "D": "Thương mại tự do đem lại lợi ích cho một quốc gia cả khi nước đó xuất khẩu lẫn khi nhập khẩu."
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 225,
+      "number": 225,
+      "printedPage": 25,
+      "pdfPage": 21,
+      "stem": "Quốc gia G là nước nhập khẩu chip máy tính, coi giá thế giới là 12 đô la mỗi chip như đã cho. Giả sử Quốc gia G áp thuế quan 5 đô la đối với chip. Kết quả nào sau đây có thể xảy ra?",
+      "options": {
+        "A": "Nhiều chip do Quốc gia G sản xuất hơn được bán ở Quốc gia G.",
+        "B": "Nhiều chip do nước ngoài sản xuất hơn được bán ở Quốc gia G.",
+        "C": "Người tiêu dùng chip của Quốc gia G có phúc lợi tốt hơn.",
+        "D": "Tổng thặng dư trên thị trường chip của Quốc gia G tăng."
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 226,
+      "number": 226,
+      "printedPage": 25,
+      "pdfPage": 21,
+      "stem": "Thuế quan",
+      "options": {
+        "A": "làm giá nội địa của hàng hóa xuất khẩu thấp hơn giá thế giới.",
+        "B": "giữ giá nội địa của hàng hóa xuất khẩu bằng giá thế giới.",
+        "C": "làm giá nội địa của hàng hóa nhập khẩu cao hơn giá thế giới.",
+        "D": "làm giá nội địa của hàng hóa nhập khẩu thấp hơn giá thế giới."
+      },
+      "answer": null,
+      "answerStatus": "unmarked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 227,
+      "number": 227,
+      "printedPage": 25,
+      "pdfPage": 21,
+      "stem": "Thuế quan đánh vào một sản phẩm làm cho",
+      "options": {
+        "A": "người bán trong nước có phúc lợi tốt hơn và người mua trong nước có phúc lợi kém đi.",
+        "B": "người bán trong nước có phúc lợi kém đi và người mua trong nước có phúc lợi kém đi.",
+        "C": "người bán trong nước có phúc lợi tốt hơn và người mua trong nước có phúc lợi tốt hơn.",
+        "D": "người bán trong nước có phúc lợi kém đi và người mua trong nước có phúc lợi tốt hơn."
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 228,
+      "number": 228,
+      "printedPage": 25,
+      "pdfPage": 21,
+      "stem": "Thuế quan là loại thuế đánh vào",
+      "options": {
+        "A": "hàng hóa xuất khẩu và làm giá nội địa của hàng hóa đó thấp hơn giá thế giới.",
+        "B": "hàng hóa xuất khẩu và bảo đảm giá nội địa của hàng hóa đó vẫn bằng giá thế giới.",
+        "C": "hàng hóa nhập khẩu và làm giá nội địa của hàng hóa đó thấp hơn giá thế giới.",
+        "D": "hàng hóa nhập khẩu và làm giá nội địa của hàng hóa đó cao hơn giá thế giới."
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 229,
+      "number": 229,
+      "printedPage": 25,
+      "pdfPage": 21,
+      "stem": "Thương mại nâng cao phúc lợi kinh tế của một quốc gia theo nghĩa là",
+      "options": {
+        "A": "phần lợi của những người được lợi lớn hơn phần thiệt của những người bị thiệt.",
+        "B": "mọi người trong nền kinh tế đều được lợi từ thương mại.",
+        "C": "vì các quốc gia có thể lựa chọn sản phẩm để giao thương, họ sẽ chọn những sản phẩm đem lại lợi ích lớn nhất cho xã hội.",
+        "D": "quốc gia đó hòa nhập vào cộng đồng quốc tế khi bắt đầu tham gia thương mại."
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 230,
+      "number": 230,
+      "printedPage": 26,
+      "pdfPage": 23,
+      "stem": "Thương mại nâng cao phúc lợi kinh tế của một quốc gia theo nghĩa là",
+      "options": {
+        "A": "cả người sản xuất lẫn người tiêu dùng trong nước đối với một hàng hóa đều có phúc lợi tốt hơn nhờ thương mại, bất kể quốc gia đó nhập khẩu hay xuất khẩu hàng hóa đang xét.",
+        "B": "phần lợi của người sản xuất trong nước đối với một hàng hóa lớn hơn phần thiệt của người tiêu dùng trong nước, bất kể quốc gia đó nhập khẩu hay xuất khẩu hàng hóa đang xét.",
+        "C": "thương mại làm tổng thặng dư tăng lên.",
+        "D": "thương mại tạo áp lực làm giảm giá của mọi hàng hóa."
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 231,
+      "number": 231,
+      "printedPage": 26,
+      "pdfPage": 23,
+      "stem": "Trong một quốc gia, giá nội địa của một sản phẩm sẽ bằng giá thế giới nếu",
+      "options": {
+        "A": "sản phẩm đó bị áp đặt các hạn chế thương mại.",
+        "B": "quốc gia đó cho phép thương mại tự do.",
+        "C": "quốc gia đó chọn nhập khẩu nhưng không xuất khẩu sản phẩm đó.",
+        "D": "quốc gia đó chọn xuất khẩu nhưng không nhập khẩu sản phẩm đó."
+      },
+      "answer": null,
+      "answerStatus": "unmarked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 232,
+      "number": 232,
+      "printedPage": 26,
+      "pdfPage": 23,
+      "stem": "Bằng sáng chế, bản quyền tác giả và nhãn hiệu",
+      "options": {
+        "A": "là những ví dụ về độc quyền do chính phủ tạo ra.",
+        "B": "là những ví dụ về rào cản gia nhập.",
+        "C": "cho phép chủ sở hữu đặt giá cao hơn.",
+        "D": "Tất cả các phương án trên đều đúng"
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 233,
+      "number": 233,
+      "printedPage": 26,
+      "pdfPage": 23,
+      "stem": "Các công ty dược phẩm được phép giữ vị thế độc quyền đối với các loại thuốc do họ phát minh nhằm",
+      "options": {
+        "A": "gia tăng khả năng cung ứng các loại thuốc đắt tiền nhưng hữu ích.",
+        "B": "gia tăng phúc lợi chung của xã hội thông qua sức khỏe tốt hơn, vì các công ty dược phẩm liên tục sản xuất ra những loại thuốc tốt hơn.",
+        "C": "khuyến khích nghiên cứu.",
+        "D": "Tất cả các phương án trên đều đúng."
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 234,
+      "number": 234,
+      "printedPage": 26,
+      "pdfPage": 23,
+      "stem": "Các doanh nghiệp khác thường không cố gắng cạnh tranh với nhà độc quyền tự nhiên vì",
+      "options": {
+        "A": "họ lo ngại bị nhà độc quyền tự nhiên trả đũa bằng các cuộc chiến giá.",
+        "B": "họ không chắc chắn về quy mô chung của thị trường.",
+        "C": "họ biết rằng mình không thể đạt được mức chi phí thấp như nhà độc quyền tự nhiên.",
+        "D": "nhà độc quyền tự nhiên không thu được lợi nhuận lớn."
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 235,
+      "number": 235,
+      "printedPage": 26,
+      "pdfPage": 23,
+      "stem": "Các nhà độc quyền sử dụng sức mạnh thị trường để",
+      "options": {
+        "A": "đặt giá bằng tổng chi phí bình quân tối thiểu.",
+        "B": "tăng lượng bán khi tăng giá.",
+        "C": "đặt mức giá cao hơn chi phí cận biên.",
+        "D": "bán phá giá lượng cung dư thừa ra thị trường."
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 236,
+      "number": 236,
+      "printedPage": 26,
+      "pdfPage": 23,
+      "stem": "Cách đơn giản nhất để độc quyền hình thành là một doanh nghiệp duy nhất",
+      "options": {
+        "A": "giảm giá xuống thấp hơn giá của các đối thủ cạnh tranh.",
+        "B": "cắt giảm sản lượng để làm tăng cầu đối với sản phẩm của mình.",
+        "C": "cùng các doanh nghiệp khác đưa ra các quyết định về giá.",
+        "D": "sở hữu một nguồn lực then chốt."
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 237,
+      "number": 237,
+      "printedPage": 26,
+      "pdfPage": 23,
+      "stem": "Chủ thể nào sau đây có nhiều khả năng nhất nắm giữ sức mạnh độc quyền?",
+      "options": {
+        "A": "một cửa hàng hoa toàn quốc",
+        "B": "một hiệu sách trực tuyến",
+        "C": "một nhà hàng địa phương",
+        "D": "một hợp tác xã điện lực địa phương"
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 238,
+      "number": 238,
+      "printedPage": 26,
+      "pdfPage": 23,
+      "stem": "Doanh thu bình quân của nhà độc quyền luôn",
+      "options": {
+        "A": "bằng doanh thu cận biên.",
+        "B": "lớn hơn giá sản phẩm.",
+        "C": "bằng giá sản phẩm.",
+        "D": "nhỏ hơn giá sản phẩm."
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 239,
+      "number": 239,
+      "printedPage": 27,
+      "pdfPage": 24,
+      "stem": "Đặc điểm nào sau đây KHÔNG phải là đặc điểm của độc quyền?",
+      "options": {
+        "A": "người bán có sức mạnh thị trường",
+        "B": "chỉ có một người bán",
+        "C": "tự do gia nhập và rút lui khỏi thị trường",
+        "D": "sản phẩm không có hàng hóa thay thế gần"
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 240,
+      "number": 240,
+      "printedPage": 27,
+      "pdfPage": 24,
+      "stem": "Đặc điểm nào sau đây KHÔNG phải là đặc điểm của độc quyền?",
+      "options": {
+        "A": "rào cản gia nhập",
+        "B": "chỉ có một người bán",
+        "C": "không có rào cản gia nhập",
+        "D": "sản phẩm không có hàng hóa thay thế gần"
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 241,
+      "number": 241,
+      "printedPage": 27,
+      "pdfPage": 24,
+      "stem": "Đặc điểm nào sau đây là đặc điểm của độc quyền tự nhiên?",
+      "options": {
+        "A": "Chi phí bình quân vượt chi phí cận biên trên một khoảng sản lượng rộng.",
+        "B": "Việc tăng số lượng doanh nghiệp làm tăng tổng chi phí bình quân của mỗi doanh nghiệp.",
+        "C": "Một doanh nghiệp có thể cung ứng sản lượng với chi phí thấp hơn hai doanh nghiệp.",
+        "D": "Tất cả các phương án trên đều đúng."
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 242,
+      "number": 242,
+      "printedPage": 27,
+      "pdfPage": 24,
+      "stem": "Đặc điểm nào sau đây là đặc điểm của độc quyền?",
+      "options": {
+        "A": "tổng chi phí bình quân tăng dần",
+        "B": "chỉ có một người mua",
+        "C": "chi phí cố định tăng dần",
+        "D": "sản phẩm không có hàng hóa thay thế gần"
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 243,
+      "number": 243,
+      "printedPage": 27,
+      "pdfPage": 24,
+      "stem": "Đặc điểm nào sau đây là đặc điểm của độc quyền?",
+      "options": {
+        "A": "chi phí cố định chiếm tỷ trọng thấp trong tổng chi phí",
+        "B": "tự do gia nhập và rút lui khỏi thị trường",
+        "C": "rào cản gia nhập",
+        "D": "chi phí cận biên giảm dần"
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 244,
+      "number": 244,
+      "printedPage": 27,
+      "pdfPage": 24,
+      "stem": "Để bán được nhiều sản phẩm hơn, nhà độc quyền phải",
+      "options": {
+        "A": "bán cho chính phủ.",
+        "B": "bán ra thị trường quốc tế.",
+        "C": "giảm giá.",
+        "D": "sử dụng sức mạnh thị trường để đẩy giá các hàng hóa bổ sung lên cao."
+      },
+      "answer": null,
+      "answerStatus": "unmarked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 245,
+      "number": 245,
+      "printedPage": 27,
+      "pdfPage": 24,
+      "stem": "Điểm nào sau đây KHÔNG phải là sự khác biệt giữa độc quyền và thị trường cạnh tranh hoàn hảo?",
+      "options": {
+        "A": "Nhà độc quyền có thể thu lợi nhuận trong dài hạn, trong khi các doanh nghiệp cạnh tranh hoàn hảo chỉ hòa vốn.",
+        "B": "Nhà độc quyền đặt giá cao hơn chi phí cận biên, trong khi các doanh nghiệp cạnh tranh hoàn hảo đặt giá bằng chi phí cận biên.",
+        "C": "Nhà độc quyền chọn sản xuất tại mức sản lượng mà doanh thu cận biên bằng chi phí cận biên, trong khi các doanh nghiệp cạnh tranh hoàn hảo thì không.",
+        "D": "Nhà độc quyền đối mặt với đường cầu dốc xuống, trong khi các doanh nghiệp cạnh tranh hoàn hảo đối mặt với đường cầu nằm ngang."
+      },
+      "answer": null,
+      "answerStatus": "unmarked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 246,
+      "number": 246,
+      "printedPage": 27,
+      "pdfPage": 24,
+      "stem": "Đối với một doanh nghiệp độc quyền, đẳng thức nào sau đây luôn đúng?",
+      "options": {
+        "A": "giá = doanh thu cận biên",
+        "B": "giá = doanh thu bình quân",
+        "C": "giá = tổng doanh thu",
+        "D": "doanh thu cận biên = chi phí cận biên"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 247,
+      "number": 247,
+      "printedPage": 27,
+      "pdfPage": 24,
+      "stem": "Đối với nhà độc quyền tối đa hóa lợi nhuận,",
+      "options": {
+        "A": "P &gt; MR = MC.",
+        "B": "P = MR = MC.",
+        "C": "P &gt; MR &gt; MC.",
+        "D": "MR &lt; MC &lt; P."
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 248,
+      "number": 248,
+      "printedPage": 27,
+      "pdfPage": 24,
+      "stem": "Đường cầu thị trường đối với nhà độc quyền thường",
+      "options": {
+        "A": "co giãn đơn vị.",
+        "B": "dốc xuống.",
+        "C": "nằm ngang.",
+        "D": "thẳng đứng."
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 249,
+      "number": 249,
+      "printedPage": 27,
+      "pdfPage": 24,
+      "stem": "Giả sử Công ty ABC Aluminum sở hữu 80% lượng quặng bauxite của thế giới, loại khoáng sản dùng để sản xuất nhôm. Rào cản gia nhập căn bản của ngành nhôm trong trường hợp này là",
+      "options": {
+        "A": "nguồn lực độc quyền.",
+        "B": "quy định của chính phủ.",
+        "C": "quy trình sản xuất.",
+        "D": "Cả a và b đều đúng."
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 250,
+      "number": 250,
+      "printedPage": 28,
+      "pdfPage": 25,
+      "stem": "Giả sử khi nhà độc quyền sản xuất 50 đơn vị thì doanh thu bình quân là $8 mỗi đơn vị, doanh thu cận biên là $4 mỗi đơn vị, chi phí cận biên là $4 mỗi đơn vị và tổng chi phí bình quân là $3 mỗi đơn vị. Chúng ta có thể kết luận gì về nhà độc quyền này?",
+      "options": {
+        "A": "Nhà độc quyền hiện đang tối đa hóa lợi nhuận, và tổng lợi nhuận là $200.",
+        "B": "Nhà độc quyền hiện đang tối đa hóa lợi nhuận, và tổng lợi nhuận là $250.",
+        "C": "Nhà độc quyền hiện chưa tối đa hóa lợi nhuận; để tối đa hóa lợi nhuận, họ nên sản xuất nhiều đơn vị hơn và đặt giá thấp hơn.",
+        "D": "Nhà độc quyền hiện chưa tối đa hóa lợi nhuận; để tối đa hóa lợi nhuận, họ nên sản xuất ít đơn vị hơn và đặt giá cao hơn."
+      },
+      "answer": null,
+      "answerStatus": "unmarked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 251,
+      "number": 251,
+      "printedPage": 28,
+      "pdfPage": 25,
+      "stem": "Giả sử khi nhà độc quyền sản xuất 75 đơn vị thì doanh thu bình quân là $10 mỗi đơn vị, doanh thu cận biên là $5 mỗi đơn vị, chi phí cận biên là $6 mỗi đơn vị và tổng chi phí bình quân là $5 mỗi đơn vị. Chúng ta có thể kết luận gì về nhà độc quyền này?",
+      "options": {
+        "A": "Nhà độc quyền hiện đang tối đa hóa lợi nhuận, và tổng lợi nhuận là $375.",
+        "B": "Nhà độc quyền hiện đang tối đa hóa lợi nhuận, và tổng lợi nhuận là $300.",
+        "C": "Nhà độc quyền hiện chưa tối đa hóa lợi nhuận; để tối đa hóa lợi nhuận, họ nên sản xuất nhiều đơn vị hơn và đặt giá thấp hơn.",
+        "D": "Nhà độc quyền hiện chưa tối đa hóa lợi nhuận; để tối đa hóa lợi nhuận, họ nên sản xuất ít đơn vị hơn và đặt giá cao hơn."
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 252,
+      "number": 252,
+      "printedPage": 28,
+      "pdfPage": 25,
+      "stem": "Giả sử một doanh nghiệp độc quyền bán đồ gá lắp (widget) và đối mặt với đường cầu dốc xuống. Khi bán đơn vị widget thứ 100, doanh nghiệp luôn nhận được",
+      "options": {
+        "A": "doanh thu cận biên từ đơn vị thứ 100 thấp hơn doanh thu cận biên từ đơn vị thứ 99.",
+        "B": "doanh thu bình quân tại đơn vị thứ 100 cao hơn doanh thu bình quân tại đơn vị thứ 99.",
+        "C": "tổng doanh thu từ 100 đơn vị cao hơn tổng doanh thu từ 99 đơn vị đầu tiên.",
+        "D": "chi phí bình quân trên mỗi đơn vị tại mức sản lượng 100 đơn vị thấp hơn tại mức 99 đơn vị."
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 253,
+      "number": 253,
+      "printedPage": 28,
+      "pdfPage": 25,
+      "stem": "Khả năng định giá sản phẩm của một nhà độc quyền tự nhiên",
+      "options": {
+        "A": "bị ràng buộc bởi đường cầu thị trường.",
+        "B": "bị ràng buộc bởi cung thị trường.",
+        "C": "không chịu ảnh hưởng của cầu thị trường.",
+        "D": "được tăng cường nhờ sự kiểm soát điều tiết của chính phủ."
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 254,
+      "number": 254,
+      "printedPage": 28,
+      "pdfPage": 25,
+      "stem": "Khi một doanh nghiệp hoạt động trong điều kiện độc quyền, giá của doanh nghiệp",
+      "options": {
+        "A": "không bị ràng buộc.",
+        "B": "bị ràng buộc bởi chi phí cận biên.",
+        "C": "bị ràng buộc bởi cầu.",
+        "D": "chỉ bị ràng buộc bởi các mục tiêu xã hội của doanh nghiệp."
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 255,
+      "number": 255,
+      "printedPage": 28,
+      "pdfPage": 25,
+      "stem": "Khi nhà độc quyền giảm giá hàng hóa của mình, người tiêu dùng",
+      "options": {
+        "A": "tiếp tục mua với lượng không đổi.",
+        "B": "mua nhiều hơn.",
+        "C": "mua ít hơn.",
+        "D": "có thể mua nhiều hơn hoặc ít hơn, tùy thuộc vào độ co giãn của cầu theo giá."
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 256,
+      "number": 256,
+      "printedPage": 28,
+      "pdfPage": 25,
+      "stem": "Khi nhà độc quyền tăng lượng sản phẩm sản xuất và bán ra, giá sản phẩm",
+      "options": {
+        "A": "không đổi.",
+        "B": "tăng.",
+        "C": "giảm.",
+        "D": "có thể tăng hoặc giảm, tùy thuộc vào độ co giãn của cầu theo giá."
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 257,
+      "number": 257,
+      "printedPage": 28,
+      "pdfPage": 25,
+      "stem": "Luật bằng sáng chế và luật bản quyền khuyến khích",
+      "options": {
+        "A": "hoạt động sáng tạo.",
+        "B": "giá thấp hơn nhờ tổng chi phí bình quân giảm dần.",
+        "C": "cạnh tranh giữa các doanh nghiệp.",
+        "D": "Tất cả các phương án trên đều đúng."
+      },
+      "answer": null,
+      "answerStatus": "unmarked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 258,
+      "number": 258,
+      "printedPage": 29,
+      "pdfPage": 26,
+      "stem": "Luật bằng sáng chế và luật bản quyền là những nguồn gốc chủ yếu của",
+      "options": {
+        "A": "độc quyền tự nhiên.",
+        "B": "độc quyền do Chính phủ tạo ra.",
+        "C": "độc quyền nguồn lực.",
+        "D": "quy định chống độc quyền."
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 259,
+      "number": 259,
+      "printedPage": 29,
+      "pdfPage": 26,
+      "stem": "Một doanh nghiệp độc quyền có thể bán 150 đơn vị sản phẩm với giá $10 mỗi đơn vị. Cách khác, họ có thể bán 151 đơn vị với giá $9,98 mỗi đơn vị. Doanh thu cận biên của đơn vị sản phẩm thứ 151 là",
+      "options": {
+        "A": "-$6,98.",
+        "B": "-$0,02.",
+        "C": "$2,45.",
+        "D": "$6,98."
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 260,
+      "number": 260,
+      "printedPage": 29,
+      "pdfPage": 26,
+      "stem": "Một lợi ích của độc quyền là",
+      "options": {
+        "A": "giá thấp hơn.",
+        "B": "sự đa dạng của nhiều sản phẩm tương tự.",
+        "C": "chi phí bình quân dài hạn giảm dần.",
+        "D": "sự sáng tạo cao hơn của các tác giả được bảo hộ bản quyền tiểu thuyết của mình."
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 261,
+      "number": 261,
+      "printedPage": 29,
+      "pdfPage": 26,
+      "stem": "Một nhà độc quyền có thể bán 300 đơn vị sản phẩm với giá $45 mỗi đơn vị. Cách khác, họ có thể bán 301 đơn vị với giá $44,60 mỗi đơn vị. Doanh thu cận biên của đơn vị sản phẩm thứ 301 là",
+      "options": {
+        "A": "-$120,00.",
+        "B": "-$75,40.",
+        "C": "-$0,40.",
+        "D": "$75,40."
+      },
+      "answer": null,
+      "answerStatus": "unmarked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 262,
+      "number": 262,
+      "printedPage": 29,
+      "pdfPage": 26,
+      "stem": "Mức sản lượng tối đa hóa lợi nhuận của nhà độc quyền được xác định bởi giao điểm của hai đường nào sau đây?",
+      "options": {
+        "A": "chi phí cận biên và cầu",
+        "B": "chi phí cận biên và doanh thu cận biên",
+        "C": "tổng chi phí bình quân và doanh thu cận biên",
+        "D": "chi phí biến đổi bình quân và doanh thu bình quân"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 263,
+      "number": 263,
+      "printedPage": 29,
+      "pdfPage": 26,
+      "stem": "Nếu một nhà độc quyền bán 100 đơn vị với giá $8 mỗi đơn vị và có tổng chi phí bình quân là $6 mỗi đơn vị, thì lợi nhuận của nhà độc quyền là bao nhiêu?",
+      "options": {
+        "A": "$200",
+        "B": "$400",
+        "C": "$600",
+        "D": "$800"
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 264,
+      "number": 264,
+      "printedPage": 29,
+      "pdfPage": 26,
+      "stem": "Nếu nhà độc quyền có chi phí cận biên bằng không, họ sẽ sản xuất",
+      "options": {
+        "A": "tại mức sản lượng làm tổng doanh thu đạt cực đại.",
+        "B": "trong khoảng mà doanh thu cận biên vẫn đang tăng.",
+        "C": "tại điểm mà doanh thu cận biên đạt cực đại.",
+        "D": "trong khoảng mà doanh thu cận biên mang giá trị âm."
+      },
+      "answer": "A",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 265,
+      "number": 265,
+      "printedPage": 29,
+      "pdfPage": 26,
+      "stem": "Nguyên nhân nào sau đây KHÔNG phải là lý do dẫn đến sự tồn tại của độc quyền?",
+      "options": {
+        "A": "bằng sáng chế",
+        "B": "định giá bằng chi phí cận biên",
+        "C": "kinh tế theo quy mô",
+        "D": "nhãn hiệu"
+      },
+      "answer": "B",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 266,
+      "number": 266,
+      "printedPage": 29,
+      "pdfPage": 26,
+      "stem": "Nhận định nào sau đây là đúng?",
+      "options": {
+        "A": "Đường cầu mà doanh nghiệp cạnh tranh phải đối mặt nằm ngang, đường cầu mà nhà độc quyền phải đối mặt cũng nằm ngang.",
+        "B": "Đường cầu mà doanh nghiệp cạnh tranh phải đối mặt dốc xuống, trong khi đường cầu mà nhà độc quyền phải đối mặt nằm ngang.",
+        "C": "Đường cầu mà doanh nghiệp cạnh tranh phải đối mặt nằm ngang, trong khi đường cầu mà nhà độc quyền phải đối mặt dốc xuống.",
+        "D": "Đường cầu mà doanh nghiệp cạnh tranh phải đối mặt dốc xuống, đường cầu mà nhà độc quyền phải đối mặt cũng dốc xuống."
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 267,
+      "number": 267,
+      "printedPage": 29,
+      "pdfPage": 26,
+      "stem": "Thị trường độc quyền được đặc trưng bởi",
+      "options": {
+        "A": "nhiều người mua và người bán.",
+        "B": "các sản phẩm “tự nhiên”.",
+        "C": "rào cản gia nhập.",
+        "D": "trạng thái cân bằng Nash."
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 268,
+      "number": 268,
+      "printedPage": 30,
+      "pdfPage": 27,
+      "stem": "Trong thực tế, đa số các thị trường không phải là độc quyền vì",
+      "options": {
+        "A": "các doanh nghiệp thường đối mặt với đường cầu dốc xuống.",
+        "B": "đường cung dốc lên.",
+        "C": "các doanh nghiệp thường cân bằng giá với chi phí cận biên.",
+        "D": "đa số hàng hóa đều có hàng hóa thay thế hợp lý."
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 269,
+      "number": 269,
+      "printedPage": 30,
+      "pdfPage": 27,
+      "stem": "Trường hợp nào sau đây KHÔNG phải là ví dụ về rào cản gia nhập?",
+      "options": {
+        "A": "Một nông dân trồng đậu nành là người đầu tiên trong quận sử dụng một nhãn hiệu phân bón mới.",
+        "B": "Microsoft được cấp bản quyền cho hệ điều hành Windows.",
+        "C": "Một công ty dược phẩm được cấp bằng sáng chế cho một loại thuốc mới điều trị chứng đau nửa đầu.",
+        "D": "Một tài xế taxi ở thành phố New York được cấp giấy phép hợp pháp để cung cấp dịch vụ vận tải tại thành phố New York."
+      },
+      "answer": null,
+      "answerStatus": "unmarked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 270,
+      "number": 270,
+      "printedPage": 30,
+      "pdfPage": 27,
+      "stem": "Trường hợp nào sau đây là ví dụ về rào cản gia nhập?",
+      "options": {
+        "A": "Crystal đặt giá dịch vụ tạo kiểu tóc cao hơn các đối thủ cạnh tranh.",
+        "B": "Dan đặt giá dịch vụ thi công vách thạch cao thấp hơn các đối thủ cạnh tranh.",
+        "C": "Jackie tặng thử miễn phí món bánh sandwich thịt băm của mình để thu hút khách hàng mới.",
+        "D": "Roseanne được cấp bản quyền cho truyện ngắn do cô viết và xuất bản."
+      },
+      "answer": "D",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    },
+    {
+      "id": 271,
+      "number": 271,
+      "printedPage": 30,
+      "pdfPage": 27,
+      "stem": "Vì có nhiều hàng hóa thay thế tốt cho sản phẩm của doanh nghiệp cạnh tranh, đường cầu mà doanh nghiệp này phải đối mặt là",
+      "options": {
+        "A": "co giãn đơn vị.",
+        "B": "hoàn toàn không co giãn.",
+        "C": "co giãn hoàn toàn.",
+        "D": "chỉ không co giãn trong một khoảng nhất định."
+      },
+      "answer": "C",
+      "answerStatus": "marked",
+      "crossedOut": [],
+      "complete": true,
+      "table": null,
+      "chart": null,
+      "sharedContext": null
+    }
+  ]
+}
